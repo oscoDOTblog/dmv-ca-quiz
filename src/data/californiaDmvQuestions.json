@@ -1,0 +1,3007 @@
+{
+  "title": "California DMV Practice Questions",
+  "source": "California Driver’s Handbook (2025)",
+  "question_count": 200,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Licensing",
+      "question": "Which California license is appropriate for most people who drive a passenger car for personal use?",
+      "options": {
+        "A": "Commercial Class A",
+        "B": "Noncommercial Class C",
+        "C": "Commercial Class B",
+        "D": "Class M1"
+      },
+      "correct_answer": "B",
+      "explanation": "A noncommercial Class C license covers most ordinary passenger vehicles. Different license classes apply to motorcycles and commercial vehicles.",
+      "source_section": "Section 1",
+      "source_page": 1
+    },
+    {
+      "id": 2,
+      "category": "Licensing",
+      "question": "For which activity must a California driver’s license be REAL ID compliant if you use it as your identification?",
+      "options": {
+        "A": "Renewing your vehicle registration",
+        "B": "Driving a rental car in California",
+        "C": "Boarding a domestic flight",
+        "D": "Taking a behind-the-wheel driving test"
+      },
+      "correct_answer": "C",
+      "explanation": "A standard California license grants driving privileges. To use a California license as identification at a domestic airport security checkpoint, it must be REAL ID compliant.",
+      "source_section": "Section 1",
+      "source_page": 1
+    },
+    {
+      "id": 3,
+      "category": "Traffic Signals",
+      "question": "What is your first action when you reach a steady circular red light?",
+      "options": {
+        "A": "Come to a complete stop.",
+        "B": "Slow down and proceed if the intersection looks clear.",
+        "C": "Stop only if another vehicle reaches the intersection first.",
+        "D": "Yield to cross traffic without stopping."
+      },
+      "correct_answer": "A",
+      "explanation": "A steady red light requires a full stop before the limit line or crosswalk. Stop before entering the intersection if neither is present.",
+      "source_section": "Section 7",
+      "source_page": 33
+    },
+    {
+      "id": 4,
+      "category": "Traffic Signals",
+      "question": "You want to turn right at a circular red light. There is no sign prohibiting the turn. When may you go?",
+      "options": {
+        "A": "After stopping completely and yielding until the turn is safe.",
+        "B": "After slowing down and checking that no one is in the crosswalk.",
+        "C": "After the driver behind you honks, provided you have already stopped.",
+        "D": "Only after the light turns green."
+      },
+      "correct_answer": "A",
+      "explanation": "A right turn on a circular red light is permitted after a full stop when the way is clear. Yield to pedestrians, bicyclists, and traffic with the right-of-way.",
+      "source_section": "Section 7",
+      "source_page": 33
+    },
+    {
+      "id": 5,
+      "category": "Traffic Signals",
+      "question": "You are in a right-turn lane facing a red arrow. The crosswalk and road are clear. What should you do?",
+      "options": {
+        "A": "Creep into the crosswalk and wait for a gap.",
+        "B": "Wait for a green signal that permits the turn.",
+        "C": "Turn as soon as the through lanes get a green light, even if your arrow stays red.",
+        "D": "Turn after a complete stop if there is no prohibition sign."
+      },
+      "correct_answer": "B",
+      "explanation": "A red arrow prohibits movement in the direction of the arrow. Wait until your turn is permitted.",
+      "source_section": "Section 7",
+      "source_page": 33
+    },
+    {
+      "id": 6,
+      "category": "Traffic Signals",
+      "question": "How should you respond to a flashing red traffic light?",
+      "options": {
+        "A": "Slow down and keep moving if cross traffic is clear.",
+        "B": "Stop completely, then proceed when you have the right-of-way and it is safe.",
+        "C": "Wait until the flashing light turns green.",
+        "D": "Stop only if you have a vehicle on your right."
+      },
+      "correct_answer": "B",
+      "explanation": "Treat a flashing red light like a stop sign. Make a full stop and check for other road users before going.",
+      "source_section": "Section 7",
+      "source_page": 33
+    },
+    {
+      "id": 7,
+      "category": "Traffic Signals",
+      "question": "A circular signal changes from green to steady yellow as you approach. What should you do?",
+      "options": {
+        "A": "Maintain your speed because yellow gives you priority.",
+        "B": "Stop if you can do so safely. Otherwise, proceed cautiously.",
+        "C": "Brake hard enough to stop every time, regardless of traffic behind you.",
+        "D": "Accelerate if you have room to clear the intersection."
+      },
+      "correct_answer": "B",
+      "explanation": "Yellow warns that red is next. If stopping safely is no longer possible, continue cautiously through the intersection.",
+      "source_section": "Section 7",
+      "source_page": 33
+    },
+    {
+      "id": 8,
+      "category": "Traffic Signals",
+      "question": "What should you do at a flashing circular yellow light when the intersection is clear?",
+      "options": {
+        "A": "Make a full stop before proceeding.",
+        "B": "Wait for a green light.",
+        "C": "Slow down and proceed cautiously.",
+        "D": "Continue without reducing speed or checking for traffic."
+      },
+      "correct_answer": "C",
+      "explanation": "A flashing yellow light calls for caution. A full stop is only needed if traffic or another hazard requires it.",
+      "source_section": "Section 7",
+      "source_page": 34
+    },
+    {
+      "id": 9,
+      "category": "Traffic Signals",
+      "question": "You face a flashing yellow left arrow and an oncoming car is approaching. What should you do?",
+      "options": {
+        "A": "Turn first because the arrow gives you priority.",
+        "B": "Wait until the arrow turns red before turning.",
+        "C": "Yield to the oncoming car and turn when it is safe.",
+        "D": "Turn as soon as the oncoming car enters the intersection."
+      },
+      "correct_answer": "C",
+      "explanation": "A flashing yellow arrow permits a left turn after you yield to oncoming traffic and anyone crossing your path.",
+      "source_section": "Section 7",
+      "source_page": 34
+    },
+    {
+      "id": 10,
+      "category": "Traffic Signals",
+      "question": "All the traffic lights at an intersection are dark. No officer is directing traffic. How should you proceed?",
+      "options": {
+        "A": "Stop and use all-way stop right-of-way rules.",
+        "B": "Proceed without stopping if you are on the wider road.",
+        "C": "Treat the dark signals as flashing yellow lights.",
+        "D": "Stop only if another driver reached the intersection first."
+      },
+      "correct_answer": "A",
+      "explanation": "When traffic signals are out, stop as if there were stop signs in every direction. Proceed in turn when the way is clear.",
+      "source_section": "Section 7",
+      "source_page": 34
+    },
+    {
+      "id": 11,
+      "category": "Right of Way",
+      "question": "Two cars reach an uncontrolled intersection at the same time from perpendicular roads. Which driver should yield?",
+      "options": {
+        "A": "The driver who sees the other car on their right.",
+        "B": "The driver whose vehicle is smaller.",
+        "C": "The driver who is traveling more slowly.",
+        "D": "The driver who sees the other car on their left."
+      },
+      "correct_answer": "A",
+      "explanation": "At an uncontrolled intersection, give the right-of-way to the vehicle on your right when you arrive at the same time.",
+      "source_section": "Section 7",
+      "source_page": 39
+    },
+    {
+      "id": 12,
+      "category": "Right of Way",
+      "question": "You are on the road that ends at an uncontrolled T intersection. Who has the right-of-way?",
+      "options": {
+        "A": "Road users on the through road.",
+        "B": "The driver closest to the center of the intersection.",
+        "C": "The driver on the road that ends, if turning right.",
+        "D": "The driver signaling longest before the intersection."
+      },
+      "correct_answer": "A",
+      "explanation": "Vehicles, bicyclists, and pedestrians on the through road have priority. Wait until you can enter or cross safely.",
+      "source_section": "Section 7",
+      "source_page": 39
+    },
+    {
+      "id": 13,
+      "category": "Right of Way",
+      "question": "You have a circular green light and want to turn left across opposing traffic. Who must you yield to?",
+      "options": {
+        "A": "Only oncoming vehicles that are already inside the intersection.",
+        "B": "Only vehicles already making a left turn.",
+        "C": "People crossing your path and oncoming traffic close enough to pose a hazard.",
+        "D": "Only pedestrians who are on your side of the center line."
+      },
+      "correct_answer": "C",
+      "explanation": "A circular green light allows you to turn after yielding. Look for pedestrians and bicyclists as well as oncoming vehicles.",
+      "source_section": "Section 7",
+      "source_page": 39
+    },
+    {
+      "id": 14,
+      "category": "Freeway Driving",
+      "question": "You are on an entrance ramp and a car is already traveling in the freeway lane you need. Who has the right-of-way?",
+      "options": {
+        "A": "You, once you activate your turn signal.",
+        "B": "You, if the entrance ramp is about to end.",
+        "C": "The car already on the freeway.",
+        "D": "Whichever vehicle is traveling faster."
+      },
+      "correct_answer": "C",
+      "explanation": "Traffic already on the freeway has the right-of-way. Adjust your speed and choose a gap that lets you merge safely.",
+      "source_section": "Section 6",
+      "source_page": 23
+    },
+    {
+      "id": 15,
+      "category": "Following Distance",
+      "question": "In good driving conditions, how much time should pass between the vehicle ahead and your vehicle reaching the same roadside marker?",
+      "options": {
+        "A": "At least three seconds.",
+        "B": "At least two seconds.",
+        "C": "At least one second.",
+        "D": "Exactly one car length for every 10 mph."
+      },
+      "correct_answer": "A",
+      "explanation": "Use a fixed point to measure a three-second gap. Add space when driving conditions reduce traction or visibility.",
+      "source_section": "Section 8",
+      "source_page": 57
+    },
+    {
+      "id": 16,
+      "category": "Signaling",
+      "question": "How far before a turn should you begin signaling?",
+      "options": {
+        "A": "At least 50 feet.",
+        "B": "At least 25 feet.",
+        "C": "At least 100 feet.",
+        "D": "Once you reach the corner."
+      },
+      "correct_answer": "C",
+      "explanation": "Signal at least 100 feet before the turn so others have time to react.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 17,
+      "category": "Signaling",
+      "question": "How long should you signal before changing lanes on a freeway?",
+      "options": {
+        "A": "At least five seconds.",
+        "B": "At least one second.",
+        "C": "At least two seconds.",
+        "D": "Only while you are crossing the lane line."
+      },
+      "correct_answer": "A",
+      "explanation": "Give other drivers at least five seconds of warning before a freeway lane change. Check your mirrors and blind spot before moving.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 18,
+      "category": "Bicycles",
+      "question": "You cannot change lanes to pass a bicyclist. How much clearance must you be able to give before passing?",
+      "options": {
+        "A": "At least 1 foot.",
+        "B": "Whatever space is available if you honk first.",
+        "C": "At least 2 feet.",
+        "D": "At least 3 feet."
+      },
+      "correct_answer": "D",
+      "explanation": "If you cannot change lanes, leave at least 3 feet between your vehicle and the bicyclist. Wait if you cannot give that clearance safely.",
+      "source_section": "Section 7",
+      "source_page": 48
+    },
+    {
+      "id": 19,
+      "category": "Bicycles",
+      "question": "You plan to turn right across a bicycle lane. How far before the turn may you enter the lane?",
+      "options": {
+        "A": "As soon as your turn signal is on, regardless of distance.",
+        "B": "Within 300 feet of the turn.",
+        "C": "Within 200 feet of the turn.",
+        "D": "Within 500 feet of the turn."
+      },
+      "correct_answer": "C",
+      "explanation": "You may enter the bike lane within 200 feet of a turn. Check your blind spot and yield to bicyclists before moving over.",
+      "source_section": "Section 6",
+      "source_page": 18
+    },
+    {
+      "id": 20,
+      "category": "Parking",
+      "question": "After parallel parking alongside a curb, how close should your vehicle be to it?",
+      "options": {
+        "A": "Within 36 inches.",
+        "B": "Within 30 inches.",
+        "C": "Within 18 inches.",
+        "D": "Within 24 inches."
+      },
+      "correct_answer": "C",
+      "explanation": "Finish with your vehicle parallel to the curb and within 18 inches of it.",
+      "source_section": "Section 6",
+      "source_page": 26
+    },
+    {
+      "id": 21,
+      "category": "Parking",
+      "question": "How much space must you generally leave between a parked vehicle and a fire hydrant?",
+      "options": {
+        "A": "At least 10 feet.",
+        "B": "At least 12 feet.",
+        "C": "At least 15 feet.",
+        "D": "At least 5 feet."
+      },
+      "correct_answer": "C",
+      "explanation": "Keep at least 15 feet clear so firefighters can reach the hydrant.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 22,
+      "category": "Speed Limits",
+      "question": "What is the speed limit in a business or residential district unless another limit is posted?",
+      "options": {
+        "A": "15 mph",
+        "B": "30 mph",
+        "C": "35 mph",
+        "D": "25 mph"
+      },
+      "correct_answer": "D",
+      "explanation": "The usual limit in business and residential districts is 25 mph. Slow down further whenever conditions require it.",
+      "source_section": "Section 7",
+      "source_page": 52
+    },
+    {
+      "id": 23,
+      "category": "Speed Limits",
+      "question": "You are within 500 feet of a school while children are outside. What is the usual speed limit when no lower limit is posted?",
+      "options": {
+        "A": "15 mph",
+        "B": "45 mph",
+        "C": "35 mph",
+        "D": "25 mph"
+      },
+      "correct_answer": "D",
+      "explanation": "The usual limit under these conditions is 25 mph. Some school zones post lower limits.",
+      "source_section": "Section 7",
+      "source_page": 50
+    },
+    {
+      "id": 24,
+      "category": "School Buses",
+      "question": "You are approaching a stopped school bus with flashing red lights from the opposite direction on a two-lane, undivided road. What should you do?",
+      "options": {
+        "A": "Stop until the red lights stop flashing and the children are safely across.",
+        "B": "Proceed once the stop arm begins to fold in, even if the red lights are still flashing.",
+        "C": "Stop only if you can already see a child crossing.",
+        "D": "Slow down and pass because the bus is in the other lane."
+      },
+      "correct_answer": "A",
+      "explanation": "Both directions stop on a two-lane, undivided road. Wait for the lights to stop flashing and for children to clear the road.",
+      "source_section": "Section 7",
+      "source_page": 51
+    },
+    {
+      "id": 25,
+      "category": "School Buses",
+      "question": "A school bus is stopped with flashing red lights on the opposite side of a highway separated by a median. What should you do?",
+      "options": {
+        "A": "Continue cautiously without making a stop for the bus.",
+        "B": "Wait until the bus starts moving before proceeding.",
+        "C": "Stop only if you are in the lane closest to the median.",
+        "D": "Stop until the bus turns off its flashing red lights."
+      },
+      "correct_answer": "A",
+      "explanation": "The stop requirement has an exception when the bus is on the opposite side of a divided highway or a highway with at least two lanes in each direction.",
+      "source_section": "Section 7",
+      "source_page": 51
+    },
+    {
+      "id": 26,
+      "category": "Alcohol and Drugs",
+      "question": "What BAC makes it illegal for a driver age 21 or older to drive a passenger car for personal use if they are not on DUI probation?",
+      "options": {
+        "A": "0.01% or higher",
+        "B": "0.04% or higher",
+        "C": "0.08% or higher",
+        "D": "0.10% or higher"
+      },
+      "correct_answer": "C",
+      "explanation": "The general BAC limit for these drivers is 0.08%. Driving while impaired can be illegal below that level.",
+      "source_section": "Section 9",
+      "source_page": 73
+    },
+    {
+      "id": 27,
+      "category": "Alcohol and Drugs",
+      "question": "At what BAC does California’s zero-tolerance rule apply to drivers under 21?",
+      "options": {
+        "A": "0.05% or higher",
+        "B": "0.04% or higher",
+        "C": "0.01% or higher",
+        "D": "0.08% or higher"
+      },
+      "correct_answer": "C",
+      "explanation": "Drivers under 21 are subject to a 0.01% BAC threshold.",
+      "source_section": "Section 9",
+      "source_page": 73
+    },
+    {
+      "id": 28,
+      "category": "Alcohol and Drugs",
+      "question": "What BAC threshold applies while operating a vehicle that requires a commercial driver’s license?",
+      "options": {
+        "A": "0.04%",
+        "B": "0.08%",
+        "C": "0.06%",
+        "D": "0.02%"
+      },
+      "correct_answer": "A",
+      "explanation": "The BAC threshold for operating a vehicle that requires a commercial license is 0.04%.",
+      "source_section": "Section 9",
+      "source_page": 73
+    },
+    {
+      "id": 29,
+      "category": "Alcohol and Drugs",
+      "question": "An adult driver’s BAC is below the applicable legal limit, but their driving is impaired. Which statement is true?",
+      "options": {
+        "A": "The driver can continue if a sober passenger rides with them.",
+        "B": "The driver can legally continue if they use local streets.",
+        "C": "The driver can still be charged with DUI.",
+        "D": "The driver is safe to drive once their BAC is below the limit."
+      },
+      "correct_answer": "C",
+      "explanation": "Alcohol can impair judgment and reaction time below the BAC limit. A DUI can be based on impairment even without a BAC measurement.",
+      "source_section": "Section 9",
+      "source_page": 73
+    },
+    {
+      "id": 30,
+      "category": "Pedestrians",
+      "question": "A pedestrian is already crossing the road outside a marked crosswalk. What should you do?",
+      "options": {
+        "A": "Maintain your speed and go around them.",
+        "B": "Slow or stop as needed to let them finish crossing safely.",
+        "C": "Continue if the pedestrian is outside your lane when you first see them.",
+        "D": "Honk to make them return to the curb."
+      },
+      "correct_answer": "B",
+      "explanation": "Use caution and give people time to clear your path, with or without a marked crosswalk.",
+      "source_section": "Section 7",
+      "source_page": 41
+    },
+    {
+      "id": 31,
+      "category": "Licensing",
+      "question": "How many attempts do applicants have to pass the original DMV knowledge test before they must reapply?",
+      "options": {
+        "A": "Five",
+        "B": "Two",
+        "C": "Four",
+        "D": "Three"
+      },
+      "correct_answer": "D",
+      "explanation": "DMV allows three knowledge-test attempts per application. After a third failure, you must reapply.",
+      "source_section": "Section 3",
+      "source_page": 5
+    },
+    {
+      "id": 32,
+      "category": "Licensing",
+      "question": "A minor fails the DMV knowledge test. How long must they wait to retake it, excluding the day they failed?",
+      "options": {
+        "A": "Three days",
+        "B": "Ten days",
+        "C": "Fourteen days",
+        "D": "Seven days"
+      },
+      "correct_answer": "D",
+      "explanation": "Minors must wait seven days before a knowledge-test retake, excluding the day of the failed test.",
+      "source_section": "Section 3",
+      "source_page": 5
+    },
+    {
+      "id": 33,
+      "category": "Licensing",
+      "question": "A minor fails the behind-the-wheel test. How long must they wait to retake it, excluding the day they failed?",
+      "options": {
+        "A": "Thirty days",
+        "B": "Ten days",
+        "C": "Seven days",
+        "D": "Fourteen days"
+      },
+      "correct_answer": "D",
+      "explanation": "The drive-test waiting period for minors is 14 days, excluding the day of the failed test.",
+      "source_section": "Section 3",
+      "source_page": 6
+    },
+    {
+      "id": 34,
+      "category": "Licensing",
+      "question": "Which documents must you bring for the car you will use on your behind-the-wheel test?",
+      "options": {
+        "A": "A bill of sale and your most recent repair receipt.",
+        "B": "Valid proof of insurance and vehicle registration.",
+        "C": "A maintenance record and the vehicle owner’s manual.",
+        "D": "The title and a smog inspection receipt."
+      },
+      "correct_answer": "B",
+      "explanation": "The examiner needs valid proof that the vehicle is insured and registered. If you use a rental, its contract must list you and allow drive tests.",
+      "source_section": "Section 3",
+      "source_page": 6
+    },
+    {
+      "id": 35,
+      "category": "Licensing",
+      "question": "An adult with a California instruction permit wants to practice on public roads. Who must sit close enough to take control if needed?",
+      "options": {
+        "A": "Any person who also holds an instruction permit.",
+        "B": "A California-licensed driver who is at least 18.",
+        "C": "A licensed driver of any age, even if seated in the back.",
+        "D": "Any adult who is at least 21, even without a license."
+      },
+      "correct_answer": "B",
+      "explanation": "Adult permit holders must practice with a California-licensed driver age 18 or older who can take control if necessary.",
+      "source_section": "Section 2",
+      "source_page": 3
+    },
+    {
+      "id": 36,
+      "category": "Teen Drivers",
+      "question": "A 17-year-old is practicing on an instruction permit. How old must the supervising California-licensed driver be?",
+      "options": {
+        "A": "At least 20",
+        "B": "At least 25",
+        "C": "At least 18",
+        "D": "At least 21"
+      },
+      "correct_answer": "B",
+      "explanation": "A driver supervising a minor permit holder must be at least 25 and sit close enough to take control if needed.",
+      "source_section": "Section 2",
+      "source_page": 3
+    },
+    {
+      "id": 37,
+      "category": "Teen Drivers",
+      "question": "How much supervised driving practice does a minor need before getting a license?",
+      "options": {
+        "A": "At least 50 hours, including 10 at night.",
+        "B": "At least 25 hours, including 5 at night.",
+        "C": "At least 40 hours, including 10 at night.",
+        "D": "At least 50 hours, all during daylight."
+      },
+      "correct_answer": "A",
+      "explanation": "The handbook requires 50 hours of supervised practice for minors, including at least 10 hours of night driving.",
+      "source_section": "Section 2",
+      "source_page": 3
+    },
+    {
+      "id": 38,
+      "category": "Teen Drivers",
+      "question": "How long must a 16-year-old hold an instruction permit before scheduling the drive test if they will still be under 18?",
+      "options": {
+        "A": "At least three months.",
+        "B": "At least one year.",
+        "C": "At least four months.",
+        "D": "At least six months."
+      },
+      "correct_answer": "D",
+      "explanation": "Applicants who will take the drive test as minors must hold an instruction permit for at least six months.",
+      "source_section": "Section 2",
+      "source_page": 3
+    },
+    {
+      "id": 39,
+      "category": "Teen Drivers",
+      "question": "During the first year of a provisional license, which hours are generally restricted for a 17-year-old driving alone?",
+      "options": {
+        "A": "11 p.m. to 5 a.m.",
+        "B": "10 p.m. to 5 a.m.",
+        "C": "Midnight to 6 a.m.",
+        "D": "9 p.m. to 6 a.m."
+      },
+      "correct_answer": "A",
+      "explanation": "The nighttime restriction runs from 11 p.m. to 5 a.m. during the first 12 months. Specific exceptions, such as a documented work need, may apply.",
+      "source_section": "Section 2",
+      "source_page": 4
+    },
+    {
+      "id": 40,
+      "category": "Licensing",
+      "question": "Which feature must remain off during the behind-the-wheel test?",
+      "options": {
+        "A": "The rearview camera display.",
+        "B": "The windshield defroster.",
+        "C": "Automated parallel parking.",
+        "D": "The turn signals."
+      },
+      "correct_answer": "C",
+      "explanation": "The test measures your ability to control the car, so automated parallel parking is prohibited. A backup camera may supplement your visual checks.",
+      "source_section": "Section 3",
+      "source_page": 7
+    },
+    {
+      "id": 41,
+      "category": "Licensing",
+      "question": "How may you use a backup camera during the behind-the-wheel test?",
+      "options": {
+        "A": "Use it instead of looking over your shoulder.",
+        "B": "Use it instead of checking mirrors if the entire bumper is visible.",
+        "C": "Turn it off because the DMV prohibits all camera displays.",
+        "D": "Use it as an aid while also checking mirrors and blind spots directly."
+      },
+      "correct_answer": "D",
+      "explanation": "A backup camera is allowed during the drive test. The examiner still expects you to check mirrors and blind spots directly.",
+      "source_section": "Section 3",
+      "source_page": 7
+    },
+    {
+      "id": 42,
+      "category": "Licensing",
+      "question": "What happens if the vehicle you brought fails the DMV’s pre-drive safety check?",
+      "options": {
+        "A": "You can continue if you sign a waiver.",
+        "B": "Only the road portion of the test is scored.",
+        "C": "You can continue as long as the car is registered.",
+        "D": "The drive test is rescheduled."
+      },
+      "correct_answer": "D",
+      "explanation": "The examination vehicle must meet the safety requirements before the drive test can begin.",
+      "source_section": "Section 3",
+      "source_page": 6
+    },
+    {
+      "id": 43,
+      "category": "Driver Fitness",
+      "question": "Which listening setup is generally prohibited for a driver?",
+      "options": {
+        "A": "Using one earbud with the other ear uncovered.",
+        "B": "Wearing ordinary earbuds in both ears.",
+        "C": "Using the car’s built-in speakers.",
+        "D": "Listening to spoken directions through the car stereo."
+      },
+      "correct_answer": "B",
+      "explanation": "Keep an ear available to hear sirens, horns, and other warnings. California generally prohibits wearing ordinary earbuds or earplugs in both ears while driving.",
+      "source_section": "Section 5",
+      "source_page": 9
+    },
+    {
+      "id": 44,
+      "category": "Driver Fitness",
+      "question": "A new over-the-counter medicine warns that it may cause drowsiness. What should you do before driving?",
+      "options": {
+        "A": "Find out how the medicine affects you and avoid driving if it makes you drowsy.",
+        "B": "Drive as usual because the warning only applies to prescription medicine.",
+        "C": "Drive as usual if you have had coffee.",
+        "D": "Take it immediately before driving so it has less time to act."
+      },
+      "correct_answer": "A",
+      "explanation": "Even medicine sold without a prescription can slow your reactions or make you sleepy. Know its effects before you drive.",
+      "source_section": "Section 5",
+      "source_page": 9
+    },
+    {
+      "id": 45,
+      "category": "Vehicle Control",
+      "question": "Which starting hand positions does the handbook recommend for hand-to-hand steering?",
+      "options": {
+        "A": "11 and 1 o’clock.",
+        "B": "10 and 2 o’clock.",
+        "C": "9 and 3 o’clock or 8 and 4 o’clock.",
+        "D": "12 and 6 o’clock."
+      },
+      "correct_answer": "C",
+      "explanation": "Start at 9 and 3 or 8 and 4. With the push-pull method, your hands stay on their own sides of the wheel.",
+      "source_section": "Section 5",
+      "source_page": 9
+    },
+    {
+      "id": 46,
+      "category": "Vehicle Control",
+      "question": "When does the handbook recommend hand-over-hand steering?",
+      "options": {
+        "A": "Whenever following a gentle highway curve.",
+        "B": "When cruising straight on the freeway.",
+        "C": "When making a low-speed turn while parking.",
+        "D": "When steering with one hand to operate a control."
+      },
+      "correct_answer": "C",
+      "explanation": "Hand-over-hand steering is useful when a low-speed maneuver, such as parking, requires substantial steering input.",
+      "source_section": "Section 5",
+      "source_page": 10
+    },
+    {
+      "id": 47,
+      "category": "Signaling",
+      "question": "You are about to turn onto a side street and see no other vehicles. What should you do?",
+      "options": {
+        "A": "Signal only after you begin turning.",
+        "B": "Skip the signal unless another driver appears.",
+        "C": "Signal before the turn anyway.",
+        "D": "Use your emergency flashers instead of a turn signal."
+      },
+      "correct_answer": "C",
+      "explanation": "Signal even on an apparently empty road. Someone walking, cycling, or driving may be outside your view.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 48,
+      "category": "Signaling",
+      "question": "Your turn signal is still flashing after you finish changing lanes. What should you do?",
+      "options": {
+        "A": "Leave it on until you reach an intersection.",
+        "B": "Cancel it once the lane change is complete.",
+        "C": "Turn on your hazard lights to cancel the signal.",
+        "D": "Switch it to the opposite direction briefly."
+      },
+      "correct_answer": "B",
+      "explanation": "Cancel a signal once the maneuver is complete so others know what you intend to do next.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 49,
+      "category": "Horns and Lights",
+      "question": "Which situation calls for using your horn?",
+      "options": {
+        "A": "A driver is waiting for pedestrians before making a turn.",
+        "B": "You want a bicyclist to let you pass where there is too little room.",
+        "C": "A driver starts moving into your lane without seeing you.",
+        "D": "The car ahead is obeying the speed limit and you want to go faster."
+      },
+      "correct_answer": "C",
+      "explanation": "Use the horn to warn of an immediate hazard or make your presence known when doing so can prevent a collision.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 50,
+      "category": "Horns and Lights",
+      "question": "Within what distance of an oncoming vehicle must you switch from high beams to low beams?",
+      "options": {
+        "A": "500 feet",
+        "B": "300 feet",
+        "C": "1,000 feet",
+        "D": "200 feet"
+      },
+      "correct_answer": "A",
+      "explanation": "Switch to low beams within 500 feet of oncoming traffic to avoid blinding the other driver.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 51,
+      "category": "Horns and Lights",
+      "question": "Within what distance of the vehicle ahead must you switch from high beams to low beams?",
+      "options": {
+        "A": "100 feet",
+        "B": "500 feet",
+        "C": "300 feet",
+        "D": "200 feet"
+      },
+      "correct_answer": "C",
+      "explanation": "Use low beams within 300 feet of the vehicle ahead. High beams can cause glare in its mirrors.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 52,
+      "category": "Horns and Lights",
+      "question": "When does the nighttime headlight requirement start after sunset?",
+      "options": {
+        "A": "30 minutes after sunset.",
+        "B": "45 minutes after sunset.",
+        "C": "60 minutes after sunset.",
+        "D": "15 minutes after sunset."
+      },
+      "correct_answer": "A",
+      "explanation": "The nighttime requirement begins 30 minutes after sunset. Darkness or adverse weather can require headlights earlier.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 53,
+      "category": "Horns and Lights",
+      "question": "When does the overnight headlight requirement end in the morning if visibility is good?",
+      "options": {
+        "A": "60 minutes before sunrise.",
+        "B": "At sunrise.",
+        "C": "30 minutes after sunrise.",
+        "D": "30 minutes before sunrise."
+      },
+      "correct_answer": "D",
+      "explanation": "Keep your headlights on until at least 30 minutes before sunrise. Continue using them if conditions still require them.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 54,
+      "category": "Horns and Lights",
+      "question": "Rain makes you turn on your windshield wipers during the day. Which lights must you use?",
+      "options": {
+        "A": "Emergency flashers only.",
+        "B": "High-beam headlights.",
+        "C": "Low-beam headlights.",
+        "D": "Parking lights only."
+      },
+      "correct_answer": "C",
+      "explanation": "If weather requires your windshield wipers, turn on your low beams so others can see you.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 55,
+      "category": "Horns and Lights",
+      "question": "You enter a mountain tunnel on a sunny day. Which lights should you use?",
+      "options": {
+        "A": "No lights if you can see the exit.",
+        "B": "Emergency flashers instead of headlights.",
+        "C": "Parking lights only.",
+        "D": "Headlights."
+      },
+      "correct_answer": "D",
+      "explanation": "Use headlights in tunnels even during the day. They help you see and make your vehicle visible to others.",
+      "source_section": "Section 5",
+      "source_page": 11
+    },
+    {
+      "id": 56,
+      "category": "Breakdowns",
+      "question": "Your vehicle has trouble and you need to stop. You can still pull off the road. What should you do?",
+      "options": {
+        "A": "Stop just beyond a curve where the shoulder is narrow.",
+        "B": "Turn on your hazard lights and pull off the road away from traffic.",
+        "C": "Stop in your lane and wait for traffic to move around you.",
+        "D": "Pull over the crest of a hill and stop where traffic cannot see you from behind."
+      },
+      "correct_answer": "B",
+      "explanation": "Get away from moving traffic if possible and use your flashers to warn other drivers. Choose a spot where approaching drivers can see you.",
+      "source_section": "Section 5",
+      "source_page": 12
+    },
+    {
+      "id": 57,
+      "category": "Lane Changes",
+      "question": "What should you do after checking your mirrors before a lane change?",
+      "options": {
+        "A": "Look over your shoulder in the direction you plan to move.",
+        "B": "Check only the rearview mirror a second time.",
+        "C": "Look down at the lane line next to your front wheel.",
+        "D": "Move halfway into the lane to see if anyone reacts."
+      },
+      "correct_answer": "A",
+      "explanation": "Motorcycles, bicycles, and cars can be hidden from your mirrors. Briefly check the blind spot on the side you plan to move toward.",
+      "source_section": "Section 6",
+      "source_page": 15
+    },
+    {
+      "id": 58,
+      "category": "Lane Changes",
+      "question": "You realize too late that you are about to miss a turn. What is the safest response?",
+      "options": {
+        "A": "Stop and back up to the turning lane.",
+        "B": "Continue to a place where you can turn around or reroute legally.",
+        "C": "Make the turn from your current lane even if the markings forbid it.",
+        "D": "Brake hard and cut across the lanes before reaching the corner."
+      },
+      "correct_answer": "B",
+      "explanation": "Continue in your lane to a safe, legal turning point. A sudden change in lane or direction can cause a collision.",
+      "source_section": "Section 6",
+      "source_page": 15
+    },
+    {
+      "id": 59,
+      "category": "Lane Use",
+      "question": "On an ordinary multilane road, what is the far-left lane generally used for?",
+      "options": {
+        "A": "Passing or preparing for a left turn.",
+        "B": "Merging from the right shoulder.",
+        "C": "Driving more slowly than surrounding traffic.",
+        "D": "Getting into position for a right turn."
+      },
+      "correct_answer": "A",
+      "explanation": "Use the left lane to pass or turn left. The right lane is normally used to enter or leave traffic.",
+      "source_section": "Section 6",
+      "source_page": 15
+    },
+    {
+      "id": 60,
+      "category": "Lane Use",
+      "question": "What does a large diamond painted in a lane typically identify?",
+      "options": {
+        "A": "A lane reserved for vehicles towing trailers.",
+        "B": "A two-way center turn lane.",
+        "C": "A carpool or high-occupancy vehicle lane.",
+        "D": "A lane that ends at the next intersection."
+      },
+      "correct_answer": "C",
+      "explanation": "A diamond marks a carpool lane. Read the posted signs for the occupancy requirement and hours of operation.",
+      "source_section": "Section 6",
+      "source_page": 16
+    },
+    {
+      "id": 61,
+      "category": "Lane Use",
+      "question": "An HOV lane runs next to you, separated by double solid lines. Where should you enter?",
+      "options": {
+        "A": "Anywhere the HOV lane is empty.",
+        "B": "At the next designated entrance.",
+        "C": "Across the double lines after signaling for five seconds.",
+        "D": "Where the double lines begin curving."
+      },
+      "correct_answer": "B",
+      "explanation": "Use marked entrances and exits to move into and out of an HOV lane. The double solid lines prohibit crossing between openings.",
+      "source_section": "Section 6",
+      "source_page": 16
+    },
+    {
+      "id": 62,
+      "category": "Lane Use",
+      "question": "What is the maximum distance you may drive in a two-way center left-turn lane?",
+      "options": {
+        "A": "300 feet",
+        "B": "500 feet",
+        "C": "100 feet",
+        "D": "200 feet"
+      },
+      "correct_answer": "D",
+      "explanation": "Use the shared center lane for the turn and travel in it for no more than 200 feet.",
+      "source_section": "Section 6",
+      "source_page": 16
+    },
+    {
+      "id": 63,
+      "category": "Lane Use",
+      "question": "What is the purpose of a two-way center lane marked with a solid outer line and a broken inner line on each side?",
+      "options": {
+        "A": "Giving right-turning traffic a place to wait.",
+        "B": "Passing slower vehicles in either direction.",
+        "C": "Preparing for left turns and lawful U-turns.",
+        "D": "Providing an extra through lane during rush hour."
+      },
+      "correct_answer": "C",
+      "explanation": "The markings identify a shared left-turn lane. Drivers from either direction may enter it to prepare for a left turn or legal U-turn.",
+      "source_section": "Section 6",
+      "source_page": 16
+    },
+    {
+      "id": 64,
+      "category": "Lane Use",
+      "question": "You are driving slowly on a two-lane road where passing is unsafe, and five vehicles are behind you. What must you do when a turnout is available?",
+      "options": {
+        "A": "Signal left so the vehicles know to pass.",
+        "B": "Pull into the turnout to let them pass.",
+        "C": "Stop in your travel lane so they can go around you.",
+        "D": "Stay in your lane until ten vehicles are behind you."
+      },
+      "correct_answer": "B",
+      "explanation": "When five or more vehicles are following and cannot safely pass, use a turnout or turnout lane to let them by.",
+      "source_section": "Section 6",
+      "source_page": 16
+    },
+    {
+      "id": 65,
+      "category": "Road Markings",
+      "question": "Large broken lane markings appear alongside your freeway lane. What should you prepare for?",
+      "options": {
+        "A": "Your lane will become a carpool lane immediately.",
+        "B": "The lane is about to become a two-way center turn lane.",
+        "C": "You are entering a zone where lane changes are forbidden.",
+        "D": "The lane may end or become an exit lane."
+      },
+      "correct_answer": "D",
+      "explanation": "Look for signs telling you whether the lane ends, merges, or exits the freeway.",
+      "source_section": "Section 6",
+      "source_page": 14
+    },
+    {
+      "id": 66,
+      "category": "Road Markings",
+      "question": "What do solid white triangles painted in a row across your lane indicate?",
+      "options": {
+        "A": "Where to yield or stop if needed.",
+        "B": "Where to begin accelerating onto a freeway.",
+        "C": "Where a passing zone begins.",
+        "D": "Where parking is allowed during restricted hours."
+      },
+      "correct_answer": "A",
+      "explanation": "The triangles form a yield line. They show approaching drivers where to yield or stop for traffic with the right-of-way.",
+      "source_section": "Section 6",
+      "source_page": 14
+    },
+    {
+      "id": 67,
+      "category": "Traffic Signals",
+      "question": "Your light turns green, but stopped cars on the far side leave no room for your vehicle. What should you do?",
+      "options": {
+        "A": "Follow the last car across even if you block cross traffic.",
+        "B": "Enter and stop in the intersection to hold your place.",
+        "C": "Wait outside the intersection until there is room to clear it.",
+        "D": "Enter the intersection and change lanes there to create room."
+      },
+      "correct_answer": "C",
+      "explanation": "A green light permits you to go when the path is clear. Wait until you can get completely through without blocking the intersection.",
+      "source_section": "Section 7",
+      "source_page": 34
+    },
+    {
+      "id": 68,
+      "category": "Traffic Signals",
+      "question": "What does a green left-turn arrow tell you?",
+      "options": {
+        "A": "You may turn or continue straight from the left-turn lane.",
+        "B": "You must wait until the arrow changes to a circular green light.",
+        "C": "You must yield to opposing traffic that has a green light before every turn.",
+        "D": "You may make a protected left turn after checking that your path is clear."
+      },
+      "correct_answer": "D",
+      "explanation": "The green arrow stops conflicting oncoming traffic and permits travel in the arrow’s direction. Still watch for anyone already in your path.",
+      "source_section": "Section 7",
+      "source_page": 34
+    },
+    {
+      "id": 69,
+      "category": "Traffic Signals",
+      "question": "A green turn arrow changes to a steady yellow arrow. What does that mean?",
+      "options": {
+        "A": "You have entered an unprotected turn phase that will last until you turn.",
+        "B": "The protected turn is ending.",
+        "C": "Drivers behind you now have the right-of-way.",
+        "D": "The next signal will always be a circular green light."
+      },
+      "correct_answer": "B",
+      "explanation": "A steady yellow arrow warns that the protected phase is ending. Stop if safe, or finish your turn cautiously if you are already in the intersection.",
+      "source_section": "Section 7",
+      "source_page": 33
+    },
+    {
+      "id": 70,
+      "category": "Road Signs",
+      "question": "At a stop sign, where should you make your full stop if a limit line is marked before the crosswalk?",
+      "options": {
+        "A": "Before crossing the limit line.",
+        "B": "At the far side of the crosswalk.",
+        "C": "Wherever you can first see cross traffic, even past the crosswalk.",
+        "D": "With your front wheels on the limit line."
+      },
+      "correct_answer": "A",
+      "explanation": "Stop at the limit line before your vehicle enters the crosswalk.",
+      "source_section": "Section 7",
+      "source_page": 35
+    },
+    {
+      "id": 71,
+      "category": "Road Signs",
+      "question": "What does a yield sign require as you approach other traffic?",
+      "options": {
+        "A": "Slow down and stop if needed to let road users with priority proceed.",
+        "B": "Maintain your speed as long as you have signaled.",
+        "C": "Proceed first once your front wheels reach the sign.",
+        "D": "Stop every time, even with a completely clear road."
+      },
+      "correct_answer": "A",
+      "explanation": "A yield sign requires you to give way. Be prepared to stop for drivers, bicyclists, or pedestrians with the right-of-way.",
+      "source_section": "Section 7",
+      "source_page": 35
+    },
+    {
+      "id": 72,
+      "category": "Road Signs",
+      "question": "What does a five-sided sign showing two people walking indicate?",
+      "options": {
+        "A": "A hospital entrance.",
+        "B": "A railroad crossing.",
+        "C": "A pedestrian-only road.",
+        "D": "A school area or school crossing."
+      },
+      "correct_answer": "D",
+      "explanation": "The five-sided sign warns of a school area. Slow down and watch for children crossing.",
+      "source_section": "Section 7",
+      "source_page": 38
+    },
+    {
+      "id": 73,
+      "category": "Road Signs",
+      "question": "What does a yellow diamond-shaped sign usually do?",
+      "options": {
+        "A": "Identifies a parking restriction.",
+        "B": "Warns of a condition or hazard ahead.",
+        "C": "Marks the boundary of a speed-limit zone.",
+        "D": "Provides the number of a highway exit."
+      },
+      "correct_answer": "B",
+      "explanation": "Diamond-shaped warning signs alert you to conditions such as curves, merging traffic, or slippery pavement.",
+      "source_section": "Section 7",
+      "source_page": 38
+    },
+    {
+      "id": 74,
+      "category": "Road Signs",
+      "question": "You see a round yellow sign with a black X and the letters RR. What is ahead?",
+      "options": {
+        "A": "A railroad crossing.",
+        "B": "A road closed to through traffic.",
+        "C": "A divided highway ending.",
+        "D": "A roundabout."
+      },
+      "correct_answer": "A",
+      "explanation": "The round warning sign marks the approach to railroad tracks. Look and listen for trains and be ready to stop.",
+      "source_section": "Section 7",
+      "source_page": 38
+    },
+    {
+      "id": 75,
+      "category": "Road Signs",
+      "question": "What does a red circle and slash over a turning arrow mean?",
+      "options": {
+        "A": "The indicated turn is prohibited.",
+        "B": "Only commercial drivers may make the turn.",
+        "C": "The turn is allowed only after stopping.",
+        "D": "You must turn in the direction of the arrow."
+      },
+      "correct_answer": "A",
+      "explanation": "The red slash prohibits the action pictured inside the circle.",
+      "source_section": "Section 7",
+      "source_page": 38
+    },
+    {
+      "id": 76,
+      "category": "Road Signs",
+      "question": "You accidentally enter a ramp and see a WRONG WAY sign facing you. What should you do?",
+      "options": {
+        "A": "Drive forward until you see a sign facing the other direction.",
+        "B": "Keep going along the shoulder with your hazard lights on.",
+        "C": "Continue to the next exit on the ramp.",
+        "D": "Get out of the way of traffic, then turn around or back out when safe."
+      },
+      "correct_answer": "D",
+      "explanation": "The sign means you are traveling against traffic. Get back to a lawful direction only when you can do so safely.",
+      "source_section": "Section 7",
+      "source_page": 38
+    },
+    {
+      "id": 77,
+      "category": "Pedestrian Signals",
+      "question": "You are on foot at the curb when the pedestrian signal changes to a flashing raised hand. What should you do?",
+      "options": {
+        "A": "Cross as long as the vehicle signal is green.",
+        "B": "Start crossing after the first car stops.",
+        "C": "Wait for the next WALK signal.",
+        "D": "Start crossing if the countdown shows more than five seconds."
+      },
+      "correct_answer": "C",
+      "explanation": "The flashing hand warns that the crossing phase is ending. Wait for the next WALK signal before starting.",
+      "source_section": "Section 7",
+      "source_page": 35
+    },
+    {
+      "id": 78,
+      "category": "Pedestrian Signals",
+      "question": "You begin a turn as the pedestrian signal shows a flashing hand. A pedestrian is still in your path. What should you do?",
+      "options": {
+        "A": "Honk to make the pedestrian stop in the middle of the street.",
+        "B": "Drive slowly around the pedestrian while they are in the crosswalk.",
+        "C": "Wait for the pedestrian to clear your path.",
+        "D": "Turn because the pedestrian signal is flashing."
+      },
+      "correct_answer": "C",
+      "explanation": "Drivers must yield to people already crossing even when the pedestrian signal is flashing.",
+      "source_section": "Section 7",
+      "source_page": 35
+    },
+    {
+      "id": 79,
+      "category": "Right of Way",
+      "question": "At a four-way stop, another car comes to a complete stop before you. With neither driver turning across the other’s path, who should go first?",
+      "options": {
+        "A": "The driver with the wider road.",
+        "B": "The driver who stopped first.",
+        "C": "The driver approaching from the right, regardless of arrival time.",
+        "D": "The driver traveling faster before stopping."
+      },
+      "correct_answer": "B",
+      "explanation": "At an all-way stop, the driver who arrives first generally goes first. Let them proceed when the way is clear.",
+      "source_section": "Section 7",
+      "source_page": 39
+    },
+    {
+      "id": 80,
+      "category": "Right of Way",
+      "question": "You want to turn right into traffic from a side street. There is a car in the lane you would enter. What should you do?",
+      "options": {
+        "A": "Start turning as soon as you signal so traffic has time to stop.",
+        "B": "Turn while the car is beside you so the other driver can change lanes.",
+        "C": "Enter first if you have been waiting longer than the car has been in the lane.",
+        "D": "Wait for a safe gap and yield to the car already in the lane."
+      },
+      "correct_answer": "D",
+      "explanation": "Give priority to traffic already occupying the lane. Enter only when you can do so without creating a hazard.",
+      "source_section": "Section 7",
+      "source_page": 39
+    },
+    {
+      "id": 81,
+      "category": "Observation",
+      "question": "How far ahead should you routinely scan the road while driving?",
+      "options": {
+        "A": "Only as far as the vehicle immediately ahead.",
+        "B": "At least 10 seconds ahead.",
+        "C": "About 3 seconds ahead.",
+        "D": "About 2 seconds ahead."
+      },
+      "correct_answer": "B",
+      "explanation": "Scanning at least 10 seconds ahead gives you time to spot hazards early and avoid sudden maneuvers.",
+      "source_section": "Section 8",
+      "source_page": 57
+    },
+    {
+      "id": 82,
+      "category": "Following Distance",
+      "question": "A car merges into your lane just ahead of you, leaving too little space. What should you do?",
+      "options": {
+        "A": "Ease off the accelerator to rebuild your following distance.",
+        "B": "Move closer until the other driver speeds up.",
+        "C": "Keep your speed so the driver knows they cut in closely.",
+        "D": "Pass immediately without checking the next lane."
+      },
+      "correct_answer": "A",
+      "explanation": "Let the gap grow by easing off the accelerator. Restoring space gives you more time to react.",
+      "source_section": "Section 8",
+      "source_page": 57
+    },
+    {
+      "id": 83,
+      "category": "Observation",
+      "question": "Where are typical blind spots in a passenger car?",
+      "options": {
+        "A": "Only directly behind the trunk.",
+        "B": "Directly ahead, beyond the hood.",
+        "C": "Only on the passenger side, even with mirrors adjusted.",
+        "D": "Off to either side, slightly behind the driver."
+      },
+      "correct_answer": "D",
+      "explanation": "The side areas just behind you may be invisible in your mirrors. Look over your shoulder before moving into them.",
+      "source_section": "Section 8",
+      "source_page": 58
+    },
+    {
+      "id": 84,
+      "category": "Observation",
+      "question": "You are about to open the driver’s door of a car parked next to moving traffic. What should you do first?",
+      "options": {
+        "A": "Check your mirror and look over your shoulder for approaching road users.",
+        "B": "Open the door as soon as the vehicle behind you comes to a stop.",
+        "C": "Open the door partway so traffic has a chance to move around it.",
+        "D": "Check only for cars because bicyclists can go around the door."
+      },
+      "correct_answer": "A",
+      "explanation": "A shoulder check can reveal bicyclists or motorcyclists that your mirror misses. Open the door only when it is clear.",
+      "source_section": "Section 8",
+      "source_page": 58
+    },
+    {
+      "id": 85,
+      "category": "Night Driving",
+      "question": "Oncoming headlights are so bright that they make it hard to see. Where should you direct your gaze?",
+      "options": {
+        "A": "Toward the right edge of your lane.",
+        "B": "Directly at the oncoming lights.",
+        "C": "Down at the dashboard until the vehicle passes.",
+        "D": "Toward the left edge of your lane near the other vehicle."
+      },
+      "correct_answer": "A",
+      "explanation": "Use the right edge of your lane as a guide. Keep track of the oncoming vehicle with your peripheral vision.",
+      "source_section": "Section 8",
+      "source_page": 59
+    },
+    {
+      "id": 86,
+      "category": "Night Driving",
+      "question": "You leave a brightly lit gas station for a dark road. How should you drive at first?",
+      "options": {
+        "A": "Use only parking lights while your eyes adjust.",
+        "B": "Drive at the speed limit immediately if traffic is light.",
+        "C": "Follow another driver closely so their taillights guide you.",
+        "D": "Drive slowly until your eyes adjust."
+      },
+      "correct_answer": "D",
+      "explanation": "Give your eyes time to adjust to the darkness, and keep your speed low enough to stop within the distance you can see.",
+      "source_section": "Section 8",
+      "source_page": 59
+    },
+    {
+      "id": 87,
+      "category": "Skids",
+      "question": "Your tires begin to lose traction on a slippery road and the car starts to skid. What should you do first?",
+      "options": {
+        "A": "Press the brake pedal firmly.",
+        "B": "Accelerate until the car straightens.",
+        "C": "Turn the wheel sharply in the opposite direction.",
+        "D": "Gradually ease off the accelerator."
+      },
+      "correct_answer": "D",
+      "explanation": "Ease off the accelerator gradually and avoid braking during a slippery-surface skid. Abrupt inputs can make the skid worse.",
+      "source_section": "Section 8",
+      "source_page": 60
+    },
+    {
+      "id": 88,
+      "category": "Skids",
+      "question": "On a slippery road, the rear of your car starts sliding to the right. Which way should you steer to correct the skid?",
+      "options": {
+        "A": "Gently to the right.",
+        "B": "Sharply to the left.",
+        "C": "Alternate quickly between left and right.",
+        "D": "Keep the wheel fixed regardless of the slide."
+      },
+      "correct_answer": "A",
+      "explanation": "Steer in the direction the rear of the car is sliding. Straighten the wheel as the car lines up to avoid overcorrecting.",
+      "source_section": "Section 8",
+      "source_page": 60
+    },
+    {
+      "id": 89,
+      "category": "Weather",
+      "question": "Rain has made the pavement slick. How should you adjust your speed and following distance?",
+      "options": {
+        "A": "Maintain your dry-road speed and following distance.",
+        "B": "Drive slower and leave a larger gap.",
+        "C": "Increase speed to spend less time on the slick pavement.",
+        "D": "Drive slower and shorten the gap to keep up with traffic."
+      },
+      "correct_answer": "B",
+      "explanation": "Wet pavement reduces traction. A lower speed and longer gap give you more room to slow or stop.",
+      "source_section": "Section 8",
+      "source_page": 61
+    },
+    {
+      "id": 90,
+      "category": "Weather",
+      "question": "You are about to drive down a steep hill covered with packed snow. How should you prepare?",
+      "options": {
+        "A": "Use cruise control to maintain speed downhill.",
+        "B": "Shift into neutral so the car rolls smoothly.",
+        "C": "Slow down and select a lower gear before going downhill.",
+        "D": "Wait until you pick up speed on the slope before braking firmly."
+      },
+      "correct_answer": "C",
+      "explanation": "A lower gear helps control speed on the descent. Slow before the hill and avoid abrupt braking or steering.",
+      "source_section": "Section 8",
+      "source_page": 60
+    },
+    {
+      "id": 91,
+      "category": "Weather",
+      "question": "When driving in dense fog is unavoidable, which combination helps you maintain control?",
+      "options": {
+        "A": "Low beams, slower speed, and a longer following gap.",
+        "B": "Parking lights, normal speed, and a longer following gap.",
+        "C": "Low beams, normal speed, and a shorter following gap.",
+        "D": "High beams, slower speed, and a shorter following gap."
+      },
+      "correct_answer": "A",
+      "explanation": "High beams can reflect off fog and create glare. Use low beams and drive slowly enough to stop within the distance you can see.",
+      "source_section": "Section 8",
+      "source_page": 64
+    },
+    {
+      "id": 92,
+      "category": "Weather",
+      "question": "Which part of a road may freeze before the rest on a cold day?",
+      "options": {
+        "A": "The pavement just past the overpass on solid ground.",
+        "B": "A recently traveled lane on level ground.",
+        "C": "A stretch exposed to the afternoon sun.",
+        "D": "A bridge or overpass."
+      },
+      "correct_answer": "D",
+      "explanation": "Bridges and overpasses often freeze first. Watch for icy patches even when the road leading up to them looks clear.",
+      "source_section": "Section 8",
+      "source_page": 61
+    },
+    {
+      "id": 93,
+      "category": "Weather",
+      "question": "You can see only 100 feet ahead in heavy rain. According to the handbook, above what speed is it unsafe to drive in that situation?",
+      "options": {
+        "A": "30 mph",
+        "B": "55 mph",
+        "C": "35 mph",
+        "D": "45 mph"
+      },
+      "correct_answer": "A",
+      "explanation": "The handbook advises against exceeding 30 mph with only 100 feet of visibility in a heavy storm. Conditions may require an even lower speed.",
+      "source_section": "Section 8",
+      "source_page": 62
+    },
+    {
+      "id": 94,
+      "category": "Hydroplaning",
+      "question": "What happens when a vehicle hydroplanes?",
+      "options": {
+        "A": "Its tires ride on water and lose contact with the pavement.",
+        "B": "Its tires grip the road more tightly as speed increases.",
+        "C": "Its brakes lock while the tires remain in contact with dry road.",
+        "D": "Its engine loses power because of wet pavement."
+      },
+      "correct_answer": "A",
+      "explanation": "Water can build up under the tires, separating them from the pavement and reducing steering and braking control.",
+      "source_section": "Section 8",
+      "source_page": 62
+    },
+    {
+      "id": 95,
+      "category": "Hydroplaning",
+      "question": "What should you do if your vehicle starts hydroplaning?",
+      "options": {
+        "A": "Ease off the accelerator and let the vehicle slow gradually.",
+        "B": "Brake hard until the tires grip again.",
+        "C": "Turn sharply toward the nearest shoulder.",
+        "D": "Accelerate to cross the standing water faster."
+      },
+      "correct_answer": "A",
+      "explanation": "Slow down gradually and avoid using the brakes while hydroplaning. Sudden braking or steering can cause a loss of control.",
+      "source_section": "Section 8",
+      "source_page": 62
+    },
+    {
+      "id": 96,
+      "category": "Observation",
+      "question": "You notice you are holding pace next to another car, just behind its driver. What should you do?",
+      "options": {
+        "A": "Keep pace until the other driver signals that they want to move.",
+        "B": "Stay there because the other driver can see you in the rearview mirror.",
+        "C": "Move closer to the lane line so your vehicle looks bigger in the mirror.",
+        "D": "Adjust your speed safely so you are clear of its blind spot."
+      },
+      "correct_answer": "D",
+      "explanation": "Avoid lingering alongside a vehicle where its driver may not see you. Create space before they need to change lanes.",
+      "source_section": "Section 8",
+      "source_page": 58
+    },
+    {
+      "id": 97,
+      "category": "Following Distance",
+      "question": "A driver is following you too closely on a multilane road. What should you do?",
+      "options": {
+        "A": "Tap your brakes firmly to signal that they are too close.",
+        "B": "Move left and match the speed of the vehicle next to you.",
+        "C": "Speed up until they can no longer stay close to you.",
+        "D": "Maintain a steady course and move right when you can safely let them pass."
+      },
+      "correct_answer": "D",
+      "explanation": "Avoid sudden braking. Give yourself extra space ahead and let the tailgater pass when you can safely move to the right.",
+      "source_section": "Section 8",
+      "source_page": 57
+    },
+    {
+      "id": 98,
+      "category": "Weather",
+      "question": "Why should you slow down when rain starts after a long dry spell?",
+      "options": {
+        "A": "Only standing water farther into the storm affects traction.",
+        "B": "Rain instantly washes away road oil, making the pavement rough.",
+        "C": "Tire grip improves as soon as the pavement becomes damp.",
+        "D": "Oil and dust on the road can make it especially slippery."
+      },
+      "correct_answer": "D",
+      "explanation": "The first rain mixes with accumulated oil and dust before they wash away. Traction may be especially poor at the start of the storm.",
+      "source_section": "Section 8",
+      "source_page": 61
+    },
+    {
+      "id": 99,
+      "category": "Observation",
+      "question": "You are leaving a curbside parking space. When should you check your blind spot?",
+      "options": {
+        "A": "After canceling your turn signal once you have joined traffic.",
+        "B": "Before pulling into the travel lane.",
+        "C": "Only if the rearview mirror shows a vehicle nearby.",
+        "D": "After the front of your car enters the lane."
+      },
+      "correct_answer": "B",
+      "explanation": "Check over your shoulder before moving from the curb. Traffic next to you can be hidden from your mirrors.",
+      "source_section": "Section 8",
+      "source_page": 58
+    },
+    {
+      "id": 100,
+      "category": "Licensing",
+      "question": "Which materials may you consult while taking the original DMV knowledge test?",
+      "options": {
+        "A": "Notes stored on your phone.",
+        "B": "None. Testing aids are prohibited.",
+        "C": "A handwritten list of road signs.",
+        "D": "A printed driver’s handbook."
+      },
+      "correct_answer": "B",
+      "explanation": "You must answer from your own knowledge during the test. The handbook, notes, and phones are prohibited as testing aids.",
+      "source_section": "Section 3",
+      "source_page": 5
+    },
+    {
+      "id": 101,
+      "category": "Road Markings",
+      "question": "On a two-lane road, the center line is broken on your side and solid on the other. When can you cross it to pass a slower car?",
+      "options": {
+        "A": "Only when both sides of the center line are broken.",
+        "B": "Whenever the car ahead is below the speed limit.",
+        "C": "Only when the other driver signals for you to pass.",
+        "D": "When the opposing lane is clear and you have room to return safely."
+      },
+      "correct_answer": "D",
+      "explanation": "A broken yellow line next to your lane permits passing when safe. Check that you can complete the pass without interfering with oncoming traffic.",
+      "source_section": "Section 6",
+      "source_page": 13
+    },
+    {
+      "id": 102,
+      "category": "Road Markings",
+      "question": "You need to turn left into a driveway across a single set of double solid yellow lines. Is the turn permitted?",
+      "options": {
+        "A": "Yes, when it is safe and no sign prohibits the turn.",
+        "B": "Only if one of the yellow lines becomes broken.",
+        "C": "Only if the driveway belongs to a business.",
+        "D": "Yes, but only if a police officer directs you across."
+      },
+      "correct_answer": "A",
+      "explanation": "You may cross a single set of double yellow lines for a safe left turn into or out of a driveway or private road.",
+      "source_section": "Section 6",
+      "source_page": 13
+    },
+    {
+      "id": 103,
+      "category": "Road Markings",
+      "question": "Two sets of double solid yellow lines are separated by at least two feet. How should you treat them?",
+      "options": {
+        "A": "As a barrier you can cross only at a designated opening.",
+        "B": "As a passing lane when oncoming traffic is clear.",
+        "C": "As a center lane for waiting to turn left.",
+        "D": "As a boundary you can cross to reach any driveway."
+      },
+      "correct_answer": "A",
+      "explanation": "The space between those sets of lines is a barrier. Use a designated opening to turn across it.",
+      "source_section": "Section 6",
+      "source_page": 13
+    },
+    {
+      "id": 104,
+      "category": "Road Markings",
+      "question": "What does a broken white line between two lanes tell you?",
+      "options": {
+        "A": "Crossing the line is allowed only when entering a driveway.",
+        "B": "Traffic in the lanes travels in opposite directions.",
+        "C": "The lane on the left is reserved for vehicles making U-turns.",
+        "D": "Traffic in both lanes travels in the same direction, and you may change lanes when safe."
+      },
+      "correct_answer": "D",
+      "explanation": "Broken white lines divide lanes moving in the same direction. Signal and check for a safe gap before moving across one.",
+      "source_section": "Section 6",
+      "source_page": 14
+    },
+    {
+      "id": 105,
+      "category": "Signaling",
+      "question": "A car driver extends their left arm out the window with their forearm pointing straight up. What are they signaling?",
+      "options": {
+        "A": "A left turn.",
+        "B": "A right turn.",
+        "C": "Slowing or stopping.",
+        "D": "A request to pass."
+      },
+      "correct_answer": "B",
+      "explanation": "For a right turn, a driver bends their left arm upward. An arm extended straight out signals a left turn.",
+      "source_section": "Section 5",
+      "source_page": 10
+    },
+    {
+      "id": 106,
+      "category": "Signaling",
+      "question": "A car driver extends their left arm out the window and points their forearm down. What does this signal mean?",
+      "options": {
+        "A": "Turning left.",
+        "B": "Slowing or stopping.",
+        "C": "Turning right.",
+        "D": "Backing up."
+      },
+      "correct_answer": "B",
+      "explanation": "A downward left forearm is the hand signal for slowing or stopping.",
+      "source_section": "Section 5",
+      "source_page": 10
+    },
+    {
+      "id": 107,
+      "category": "Turns",
+      "question": "You are making an ordinary right turn onto a two-way street with several lanes in your direction. Where should you finish the turn if no markings direct you otherwise?",
+      "options": {
+        "A": "Straddling the two rightmost lanes until you straighten out.",
+        "B": "In the lane nearest the center line.",
+        "C": "In whichever lane has the least traffic.",
+        "D": "In the lane nearest the right curb."
+      },
+      "correct_answer": "D",
+      "explanation": "Finish a standard right turn in the rightmost lane. You can signal and change lanes afterward if it is safe.",
+      "source_section": "Section 6",
+      "source_page": 18
+    },
+    {
+      "id": 108,
+      "category": "Turns",
+      "question": "There is no sign prohibiting a turn on red. After a full stop and yielding, when may you turn left at a circular red light?",
+      "options": {
+        "A": "From a two-way street onto a two-way street.",
+        "B": "From a one-way street onto a two-way street.",
+        "C": "From a two-way street onto a one-way street.",
+        "D": "From a one-way street onto a one-way street."
+      },
+      "correct_answer": "D",
+      "explanation": "A left turn on a circular red is permitted from one one-way street onto another after stopping and yielding, unless a sign prohibits it.",
+      "source_section": "Section 6",
+      "source_page": 20
+    },
+    {
+      "id": 109,
+      "category": "Turns",
+      "question": "You are stopped while waiting to turn left across oncoming traffic. Where should your front wheels point while you wait?",
+      "options": {
+        "A": "To the right, toward the curb.",
+        "B": "To the left, toward your destination.",
+        "C": "At a slight angle toward the oncoming lane.",
+        "D": "Straight ahead."
+      },
+      "correct_answer": "D",
+      "explanation": "Keep the wheels straight until you can begin the turn. Turned wheels could send you into oncoming traffic if a vehicle hits you from behind.",
+      "source_section": "Section 6",
+      "source_page": 19
+    },
+    {
+      "id": 110,
+      "category": "Turns",
+      "question": "You want to make a U-turn, but a curve prevents you from seeing clearly for 200 feet in one direction. What should you do?",
+      "options": {
+        "A": "Make the turn after signaling and checking your mirrors.",
+        "B": "Make the turn if you can see at least 200 feet in the other direction.",
+        "C": "Continue to a location with adequate visibility where the turn is legal.",
+        "D": "Use the shoulder to complete the turn in several steps."
+      },
+      "correct_answer": "C",
+      "explanation": "A U-turn requires a clear view for at least 200 feet in both directions. Find a safer, legal location.",
+      "source_section": "Section 6",
+      "source_page": 20
+    },
+    {
+      "id": 111,
+      "category": "Turns",
+      "question": "You need to turn around and see an empty fire station driveway. What should you do?",
+      "options": {
+        "A": "Use the driveway if no fire engine is moving.",
+        "B": "Make a U-turn in front of the fire station as long as you stay on the road.",
+        "C": "Back into the driveway so you can leave quickly.",
+        "D": "Continue to another location where you can turn legally."
+      },
+      "correct_answer": "D",
+      "explanation": "The handbook prohibits U-turns in front of a fire station and using its driveway to turn around. Keep access clear for emergency crews.",
+      "source_section": "Section 6",
+      "source_page": 20
+    },
+    {
+      "id": 112,
+      "category": "Vehicle Control",
+      "question": "When stopping behind another car, how much space does the handbook recommend leaving?",
+      "options": {
+        "A": "Just enough to keep your bumpers from touching.",
+        "B": "Enough to see the other car’s rear wheels.",
+        "C": "Enough to see the other car’s license plate.",
+        "D": "Enough to see only the top of the other car’s bumper."
+      },
+      "correct_answer": "B",
+      "explanation": "Keep the rear wheels of the vehicle ahead in view as you stop behind it. This leaves room to maneuver and helps you avoid rolling too close.",
+      "source_section": "Section 6",
+      "source_page": 22
+    },
+    {
+      "id": 113,
+      "category": "Freeway Driving",
+      "question": "How should you adjust your speed on a freeway entrance ramp when traffic is moving steadily?",
+      "options": {
+        "A": "Stop at the end of the ramp, then accelerate from a standstill.",
+        "B": "Keep your ramp speed until your vehicle is completely in the freeway lane.",
+        "C": "Drive faster than freeway traffic so drivers can merge behind you.",
+        "D": "Get near the speed of freeway traffic and merge into a safe gap."
+      },
+      "correct_answer": "D",
+      "explanation": "Use the ramp to approach the speed of traffic and look for a gap. Stop before merging only when necessary.",
+      "source_section": "Section 6",
+      "source_page": 23
+    },
+    {
+      "id": 114,
+      "category": "Freeway Driving",
+      "question": "You are in the correct lane for your freeway exit. Roughly how early should you signal before exiting?",
+      "options": {
+        "A": "One second before the exit.",
+        "B": "Five seconds before the exit.",
+        "C": "As soon as you reach the ramp’s first curve.",
+        "D": "After your car is fully on the exit ramp."
+      },
+      "correct_answer": "B",
+      "explanation": "The handbook recommends signaling about five seconds before exiting. Get into the correct lane in advance and reduce to a safe speed for the exit.",
+      "source_section": "Section 6",
+      "source_page": 23
+    },
+    {
+      "id": 115,
+      "category": "Turns",
+      "question": "You are waiting to turn left. An oncoming driver signals a right turn but has not started turning. What should you do?",
+      "options": {
+        "A": "Begin turning as soon as the other driver’s signal lights up.",
+        "B": "Pull into the oncoming lane to make your intention obvious.",
+        "C": "Assume the other driver will turn if they slow down a little.",
+        "D": "Wait until the car actually starts turning and your path is clear."
+      },
+      "correct_answer": "D",
+      "explanation": "The signal could be on by mistake or intended for a later turn. Wait until the driver commits and check that your path is clear.",
+      "source_section": "Section 6",
+      "source_page": 24
+    },
+    {
+      "id": 116,
+      "category": "Passing",
+      "question": "You are behind a slow car on a two-lane road approaching a hillcrest that hides oncoming traffic. What should you do?",
+      "options": {
+        "A": "Pass quickly before the vehicle reaches the top of the hill.",
+        "B": "Use the right shoulder to pass without crossing the center line.",
+        "C": "Begin passing as long as the center line is broken.",
+        "D": "Stay behind until you can see enough clear road to pass safely."
+      },
+      "correct_answer": "D",
+      "explanation": "Wait when a hill or curve blocks your view. You need enough visible road to pass and return to your lane safely.",
+      "source_section": "Section 6",
+      "source_page": 24
+    },
+    {
+      "id": 117,
+      "category": "Passing",
+      "question": "The driver ahead is turning left. When may you pass them on the right?",
+      "options": {
+        "A": "Only after the driver ahead completes the turn and stops.",
+        "B": "When you can do so safely without leaving the paved or main-traveled part of the road.",
+        "C": "Only if you first drive into the opposing lane.",
+        "D": "Whenever the right shoulder is wide enough for your tires."
+      },
+      "correct_answer": "B",
+      "explanation": "You may pass a left-turning vehicle on the right if there is room on the traveled roadway and you can do it safely.",
+      "source_section": "Section 6",
+      "source_page": 25
+    },
+    {
+      "id": 118,
+      "category": "Passing",
+      "question": "Another vehicle has started passing you. How should you respond under normal conditions?",
+      "options": {
+        "A": "Hold your lane and keep a steady speed.",
+        "B": "Move toward the center line so they can see you.",
+        "C": "Accelerate to shorten the time they are beside you.",
+        "D": "Brake sharply as they pull alongside."
+      },
+      "correct_answer": "A",
+      "explanation": "Maintain your lane position and speed to give the passing driver a predictable path.",
+      "source_section": "Section 6",
+      "source_page": 25
+    },
+    {
+      "id": 119,
+      "category": "Hill Parking",
+      "question": "Which way should you turn your front wheels when parking uphill next to a curb?",
+      "options": {
+        "A": "Away from the curb.",
+        "B": "Straight ahead.",
+        "C": "Toward the curb.",
+        "D": "Either way if the roadway is dry."
+      },
+      "correct_answer": "A",
+      "explanation": "Turn uphill wheels away from the curb and let the vehicle roll back gently until the tire touches it. Set the parking brake.",
+      "source_section": "Section 6",
+      "source_page": 27
+    },
+    {
+      "id": 120,
+      "category": "Hill Parking",
+      "question": "Which way should you turn your front wheels when parking downhill next to a curb?",
+      "options": {
+        "A": "Away from the curb.",
+        "B": "Toward the curb.",
+        "C": "Straight ahead.",
+        "D": "Toward the center of the road."
+      },
+      "correct_answer": "B",
+      "explanation": "Point the front wheels at the curb so it can stop the vehicle if it rolls forward. Set the parking brake.",
+      "source_section": "Section 6",
+      "source_page": 27
+    },
+    {
+      "id": 121,
+      "category": "Hill Parking",
+      "question": "You park on the right side of a sloping road with no curb. Which way should you turn your front wheels?",
+      "options": {
+        "A": "Straight ahead in the direction the vehicle is facing.",
+        "B": "Left, toward the center of the road.",
+        "C": "Left uphill and right downhill.",
+        "D": "Right, toward the shoulder."
+      },
+      "correct_answer": "D",
+      "explanation": "Turn toward the shoulder on a hill without a curb so the vehicle would roll away from traffic if the brakes failed.",
+      "source_section": "Section 6",
+      "source_page": 27
+    },
+    {
+      "id": 122,
+      "category": "Colored Curbs",
+      "question": "When may you stop at a white curb?",
+      "options": {
+        "A": "For as long as your hazard lights are on.",
+        "B": "To park for the time printed on a green curb nearby.",
+        "C": "Briefly to pick up or drop off passengers.",
+        "D": "To leave your car while making a delivery."
+      },
+      "correct_answer": "C",
+      "explanation": "A white curb is for passenger pickup and drop-off. Stay only as long as that takes.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 123,
+      "category": "Colored Curbs",
+      "question": "What does a green-painted curb indicate?",
+      "options": {
+        "A": "Parking is reserved for vehicles with disability placards.",
+        "B": "Parking is allowed for a limited time.",
+        "C": "Only freight loading is allowed.",
+        "D": "Only passenger drop-off is allowed."
+      },
+      "correct_answer": "B",
+      "explanation": "You may park at a green curb for the time limit shown on a nearby sign or on the curb itself.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 124,
+      "category": "Colored Curbs",
+      "question": "What is a yellow curb used for?",
+      "options": {
+        "A": "General parking with no time restriction.",
+        "B": "Emergency parking only.",
+        "C": "Loading or unloading passengers or freight within the posted time.",
+        "D": "Picking up passengers only, with freight prohibited."
+      },
+      "correct_answer": "C",
+      "explanation": "Observe the posted loading limit. If you drive a noncommercial vehicle, you usually must stay with it.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 125,
+      "category": "Parking",
+      "question": "You have a valid disability placard and see a crosshatched area beside an accessible parking space. Can you park on the stripes?",
+      "options": {
+        "A": "Yes, if you stay with the vehicle.",
+        "B": "No. Leave the crosshatched area clear for access.",
+        "C": "Yes, if all blue spaces are occupied.",
+        "D": "Yes, if the placard is displayed."
+      },
+      "correct_answer": "B",
+      "explanation": "The striped area leaves room for people to enter and exit vehicles, including space for mobility equipment.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 126,
+      "category": "Colored Curbs",
+      "question": "The curb is painted red and there is no sign allowing a special use. May you stop there to drop off a passenger?",
+      "options": {
+        "A": "Yes, if you turn on your hazard lights.",
+        "B": "No. A red curb prohibits stopping, standing, and parking.",
+        "C": "Yes, if the passenger gets out immediately.",
+        "D": "Yes, if you remain behind the wheel."
+      },
+      "correct_answer": "B",
+      "explanation": "A red curb must stay clear. A brief passenger drop-off still counts as stopping.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 127,
+      "category": "Parking",
+      "question": "You want to park before a crosswalk on the side traffic approaches. There is no curb extension or sign changing the rule. What clearance is generally required?",
+      "options": {
+        "A": "No clearance if the curb is unpainted.",
+        "B": "At least 10 feet from the crosswalk.",
+        "C": "At least 20 feet from the crosswalk.",
+        "D": "At least 15 feet from the crosswalk."
+      },
+      "correct_answer": "C",
+      "explanation": "The general rule keeps the 20 feet leading up to the crosswalk clear so people can see approaching traffic and drivers can see pedestrians. A curb extension changes the distance to 15 feet.",
+      "source_section": "Section 6",
+      "source_page": 28
+    },
+    {
+      "id": 128,
+      "category": "Traffic Stops",
+      "question": "A police officer signals you to pull over on a freeway. What should you do when it is safe?",
+      "options": {
+        "A": "Continue in your lane to the next exit without signaling.",
+        "B": "Pull into the closest travel lane and slow to a stop.",
+        "C": "Stop in the current lane as soon as you see the lights.",
+        "D": "Signal right and move completely onto the right shoulder."
+      },
+      "correct_answer": "D",
+      "explanation": "Use your right signal to acknowledge the officer, then pull fully onto the right shoulder. Choose a well-lit place if possible.",
+      "source_section": "Section 6",
+      "source_page": 29
+    },
+    {
+      "id": 129,
+      "category": "Roundabouts",
+      "question": "As you approach a roundabout, which vehicles must you yield to before entering?",
+      "options": {
+        "A": "Vehicles entering from the next road to the right.",
+        "B": "Only any vehicle approaching behind you.",
+        "C": "Only large vehicles already circulating in the roundabout.",
+        "D": "Vehicles already circulating in the roundabout."
+      },
+      "correct_answer": "D",
+      "explanation": "Slow down and give circulating traffic the right-of-way. Enter to the right when there is a safe gap.",
+      "source_section": "Section 7",
+      "source_page": 40
+    },
+    {
+      "id": 130,
+      "category": "Roundabouts",
+      "question": "What should you do if you miss your exit in a single-lane roundabout?",
+      "options": {
+        "A": "Drive over the center island to reach the exit.",
+        "B": "Stop inside the roundabout until you can back up.",
+        "C": "Turn around to reach the exit from the other direction.",
+        "D": "Continue around until you reach the exit again."
+      },
+      "correct_answer": "D",
+      "explanation": "Stay with the counterclockwise flow and make another lap. Signal when you exit.",
+      "source_section": "Section 7",
+      "source_page": 40
+    },
+    {
+      "id": 131,
+      "category": "Roundabouts",
+      "question": "You are approaching a two-lane roundabout and want to take the first exit on the right. No markings direct you otherwise. Which lane should you use?",
+      "options": {
+        "A": "Enter in the right lane and exit in the left lane.",
+        "B": "Enter and exit in the right lane.",
+        "C": "Enter in the left lane and exit in the right lane.",
+        "D": "Enter and exit in the left lane."
+      },
+      "correct_answer": "B",
+      "explanation": "Use the right lane for the right turn and stay in that lane through the exit. Follow posted signs and lane markings.",
+      "source_section": "Section 7",
+      "source_page": 40
+    },
+    {
+      "id": 132,
+      "category": "Roundabouts",
+      "question": "Which way does traffic circulate around the center island of a roundabout in California?",
+      "options": {
+        "A": "Clockwise.",
+        "B": "Either way, depending on traffic.",
+        "C": "Clockwise for the first exit and counterclockwise for later exits.",
+        "D": "Counterclockwise."
+      },
+      "correct_answer": "D",
+      "explanation": "Enter by moving to the right of the center island and follow the counterclockwise flow.",
+      "source_section": "Section 7",
+      "source_page": 40
+    },
+    {
+      "id": 133,
+      "category": "Pedestrians",
+      "question": "A vehicle in the lane beside you has stopped at a crosswalk. You cannot see anyone crossing. What should you do?",
+      "options": {
+        "A": "Pass if your traffic light is green.",
+        "B": "Wait behind the stopped vehicle until it moves and you can check that the crossing is clear.",
+        "C": "Honk, then pass if the other driver stays stopped.",
+        "D": "Pass slowly unless you see a pedestrian step into your lane."
+      },
+      "correct_answer": "B",
+      "explanation": "A stopped vehicle can hide a pedestrian. Wait and check the crossing before continuing.",
+      "source_section": "Section 7",
+      "source_page": 41
+    },
+    {
+      "id": 134,
+      "category": "Pedestrians",
+      "question": "A person is crossing at an intersection where the crosswalk has no painted lines. Who has the right-of-way?",
+      "options": {
+        "A": "The pedestrian in the unmarked crosswalk.",
+        "B": "The pedestrian only if a crossing guard is present.",
+        "C": "The driver, if traveling straight.",
+        "D": "The driver, because no lines are painted."
+      },
+      "correct_answer": "A",
+      "explanation": "Pedestrians have the right-of-way in both marked and unmarked crosswalks. Stop as needed to let them cross safely.",
+      "source_section": "Section 7",
+      "source_page": 41
+    },
+    {
+      "id": 135,
+      "category": "Pedestrians",
+      "question": "A person using a white cane is crossing in front of you. What should you do?",
+      "options": {
+        "A": "Honk so they know where your car is.",
+        "B": "Stop and give them time to clear your path.",
+        "C": "Drive around them if there is a gap in the next lane.",
+        "D": "Roll forward slowly so they can hear your car."
+      },
+      "correct_answer": "B",
+      "explanation": "A person using a white cane or guide dog has the right-of-way. Stop and wait quietly so they can cross safely.",
+      "source_section": "Section 7",
+      "source_page": 42
+    },
+    {
+      "id": 136,
+      "category": "Mountain Roads",
+      "question": "Two vehicles meet on a steep, narrow road where there is no room to pass. Which vehicle should back up?",
+      "options": {
+        "A": "The vehicle facing downhill.",
+        "B": "The vehicle that reached the narrow section first.",
+        "C": "The vehicle facing uphill.",
+        "D": "The vehicle traveling more slowly before stopping."
+      },
+      "correct_answer": "A",
+      "explanation": "The uphill-facing vehicle has the right-of-way. The downhill-facing vehicle has better control while backing uphill and should make room.",
+      "source_section": "Section 7",
+      "source_page": 42
+    },
+    {
+      "id": 137,
+      "category": "Large Vehicles",
+      "question": "You are behind a truck and cannot see either of its side mirrors. What should you assume?",
+      "options": {
+        "A": "The truck driver may be unable to see you.",
+        "B": "The driver can see you clearly in a center rearview mirror.",
+        "C": "The driver can see you only when you switch to high beams.",
+        "D": "The driver has a clearer view of you because you are centered behind the truck."
+      },
+      "correct_answer": "A",
+      "explanation": "Trucks have large blind spots. If you cannot see the side mirrors, give yourself more space and assume the truck driver cannot see you.",
+      "source_section": "Section 7",
+      "source_page": 42
+    },
+    {
+      "id": 138,
+      "category": "Large Vehicles",
+      "question": "You pass a large truck and want to return to its lane. Why should you leave extra room in front of the truck?",
+      "options": {
+        "A": "The truck needs room to use the shoulder to pass you.",
+        "B": "A truck stops more quickly when another car is directly ahead.",
+        "C": "The truck needs more distance to slow or stop.",
+        "D": "The truck must accelerate every time another vehicle passes."
+      },
+      "correct_answer": "C",
+      "explanation": "A heavy vehicle needs more stopping distance. Leave a generous gap before moving back into its lane.",
+      "source_section": "Section 7",
+      "source_page": 43
+    },
+    {
+      "id": 139,
+      "category": "Large Vehicles",
+      "question": "A truck signals right, then swings slightly left as it approaches the corner. What should you do?",
+      "options": {
+        "A": "Pull alongside the truck so the driver can see that you are waiting.",
+        "B": "Pass on the right while it moves left.",
+        "C": "Stay behind it and give it room to complete the right turn.",
+        "D": "Follow closely to keep other cars from moving into the gap."
+      },
+      "correct_answer": "C",
+      "explanation": "A truck may swing wide to give its rear wheels room to clear a corner. The gap on its right can close quickly.",
+      "source_section": "Section 7",
+      "source_page": 43
+    },
+    {
+      "id": 140,
+      "category": "Light Rail",
+      "question": "You are preparing to turn across light rail tracks. When should you complete the turn?",
+      "options": {
+        "A": "As soon as the vehicle in front of you makes the turn.",
+        "B": "When the train is moving slowly enough that it could stop for you.",
+        "C": "When your signal permits it and you have checked that no light rail vehicle is approaching.",
+        "D": "When your turn signal has been on long enough to alert the operator."
+      },
+      "correct_answer": "C",
+      "explanation": "Check the tracks and follow the traffic signal before turning. Never turn in front of an approaching light rail vehicle.",
+      "source_section": "Section 7",
+      "source_page": 44
+    },
+    {
+      "id": 141,
+      "category": "Motorcycles",
+      "question": "You want to pass a motorcyclist ahead of you on a multilane road. How should you do it?",
+      "options": {
+        "A": "Use another lane and give the motorcyclist the full lane.",
+        "B": "Squeeze past in the same lane if the motorcycle stays to the right.",
+        "C": "Follow closely until the motorcyclist moves onto the shoulder.",
+        "D": "Drive halfway into the adjacent lane and pass without signaling."
+      },
+      "correct_answer": "A",
+      "explanation": "Give motorcyclists room to adjust for hazards. Change lanes safely to pass instead of overtaking within their lane.",
+      "source_section": "Section 7",
+      "source_page": 44
+    },
+    {
+      "id": 142,
+      "category": "Emergency Vehicles",
+      "question": "An ambulance approaches from behind using its siren and red lights. You are clear of the intersection. What should you do?",
+      "options": {
+        "A": "Pull to the right edge and stop until it passes.",
+        "B": "Move left and match the ambulance’s speed.",
+        "C": "Accelerate to the next intersection before moving over.",
+        "D": "Stop where you are so the ambulance can choose a lane."
+      },
+      "correct_answer": "A",
+      "explanation": "Give the ambulance a clear path by moving to the right and stopping. Wait for it and any accompanying emergency vehicles to pass.",
+      "source_section": "Section 7",
+      "source_page": 45
+    },
+    {
+      "id": 143,
+      "category": "Emergency Vehicles",
+      "question": "You are already in an intersection when an emergency vehicle approaches with a siren and red lights. What should you do?",
+      "options": {
+        "A": "Stop immediately in the middle of the intersection.",
+        "B": "Turn left immediately even if you are in a through lane.",
+        "C": "Clear the intersection, then pull right and stop when safe.",
+        "D": "Back out into the lane behind you."
+      },
+      "correct_answer": "C",
+      "explanation": "Continue through to avoid blocking the emergency vehicle. Then move to the right and stop as soon as you safely can.",
+      "source_section": "Section 7",
+      "source_page": 45
+    },
+    {
+      "id": 144,
+      "category": "Emergency Vehicles",
+      "question": "A tow truck is stopped on the shoulder with flashing amber lights. The adjacent lane is open. What should you do?",
+      "options": {
+        "A": "Move a lane away but accelerate as you pass.",
+        "B": "Remain in the nearest lane and maintain your speed.",
+        "C": "Move a lane away when safe and slow down.",
+        "D": "Use the shoulder to give the rest of traffic room."
+      },
+      "correct_answer": "C",
+      "explanation": "Move over and slow down for stopped tow trucks with warning lights. Leave room for workers and equipment.",
+      "source_section": "Section 7",
+      "source_page": 49
+    },
+    {
+      "id": 145,
+      "category": "Work Zones",
+      "question": "A work-zone flagger signals you to stop even though the lane ahead appears clear. What should you do?",
+      "options": {
+        "A": "Follow the last car through even if the flagger stops you.",
+        "B": "Continue after making eye contact with the flagger.",
+        "C": "Stop and wait for the flagger’s direction to proceed.",
+        "D": "Proceed slowly because there is no equipment in your lane."
+      },
+      "correct_answer": "C",
+      "explanation": "Follow the flagger’s directions. Workers may be alternating traffic through one lane or protecting a hazard that is out of your view.",
+      "source_section": "Section 7",
+      "source_page": 49
+    },
+    {
+      "id": 146,
+      "category": "School Buses",
+      "question": "What do flashing yellow lights on a school bus ahead mean?",
+      "options": {
+        "A": "Stop and stay stopped until the yellow lights turn off, even if the bus keeps moving.",
+        "B": "Slow down and prepare to stop.",
+        "C": "Maintain your speed because the lights are only for children.",
+        "D": "Pass before the bus turns on the red lights."
+      },
+      "correct_answer": "B",
+      "explanation": "Yellow lights warn that the school bus is preparing to stop. Reduce speed and be ready for the red lights.",
+      "source_section": "Section 7",
+      "source_page": 50
+    },
+    {
+      "id": 147,
+      "category": "Railroad Crossings",
+      "question": "A railroad gate has risen, but the red warning lights are still flashing. What should you do?",
+      "options": {
+        "A": "Cross if the last train has passed your lane.",
+        "B": "Remain stopped until the lights stop flashing and it is safe to cross.",
+        "C": "Cross as soon as the gate is fully raised.",
+        "D": "Follow the car ahead even if the lights are still flashing."
+      },
+      "correct_answer": "B",
+      "explanation": "The flashing red lights still require you to stop. Another train may be coming from either direction.",
+      "source_section": "Section 7",
+      "source_page": 51
+    },
+    {
+      "id": 148,
+      "category": "Railroad Crossings",
+      "question": "Traffic is backed up on the far side of a railroad crossing. When should you start across?",
+      "options": {
+        "A": "As soon as the crossing gate is upright.",
+        "B": "Once the car ahead begins to cross, even if it stops on the far side.",
+        "C": "When your front wheels can clear the nearest track.",
+        "D": "Only when there is enough room beyond the tracks for your whole vehicle."
+      },
+      "correct_answer": "D",
+      "explanation": "Wait before the tracks until you can clear them completely. A train can approach on any track while traffic is stopped.",
+      "source_section": "Section 7",
+      "source_page": 52
+    },
+    {
+      "id": 149,
+      "category": "Railroad Crossings",
+      "question": "Within 100 feet of an uncontrolled railroad crossing, you cannot see 400 feet along the tracks in both directions. What is the speed limit?",
+      "options": {
+        "A": "10 mph",
+        "B": "25 mph",
+        "C": "15 mph",
+        "D": "20 mph"
+      },
+      "correct_answer": "C",
+      "explanation": "The 15 mph limit applies under these visibility conditions at an uncontrolled crossing. Slow down further or stop when needed to check for a train.",
+      "source_section": "Section 7",
+      "source_page": 51
+    },
+    {
+      "id": 150,
+      "category": "Speed Limits",
+      "question": "What is the speed limit in an alley?",
+      "options": {
+        "A": "20 mph",
+        "B": "25 mph",
+        "C": "15 mph",
+        "D": "10 mph"
+      },
+      "correct_answer": "C",
+      "explanation": "The speed limit in an alley is 15 mph. Be ready to stop for people or vehicles emerging from driveways.",
+      "source_section": "Section 7",
+      "source_page": 51
+    },
+    {
+      "id": 151,
+      "category": "Speed Limits",
+      "question": "You are approaching an intersection with no signs or signals, and buildings block your view of cross traffic until you reach it. What is the speed limit at this blind intersection?",
+      "options": {
+        "A": "20 mph",
+        "B": "30 mph",
+        "C": "15 mph",
+        "D": "25 mph"
+      },
+      "correct_answer": "C",
+      "explanation": "The limit at a blind intersection is 15 mph. Approach slowly and ease forward only as needed to see cross traffic.",
+      "source_section": "Section 7",
+      "source_page": 51
+    },
+    {
+      "id": 152,
+      "category": "Towing",
+      "question": "You are towing a trailer on a highway with a lane designated for slower vehicles. Which lane should you use under normal conditions?",
+      "options": {
+        "A": "Any lane with the fewest vehicles.",
+        "B": "The lane immediately to the left of the designated lane.",
+        "C": "The far-left lane.",
+        "D": "The designated slower-vehicle lane."
+      },
+      "correct_answer": "D",
+      "explanation": "When towing, use the far-right lane or a lane designated for slower vehicles.",
+      "source_section": "Section 7",
+      "source_page": 50
+    },
+    {
+      "id": 153,
+      "category": "Sharing the Road",
+      "question": "You see an orange triangle with a red border on the back of a vehicle. What does it identify?",
+      "options": {
+        "A": "A vehicle that is about to turn left.",
+        "B": "A vehicle carrying a hazardous load.",
+        "C": "A slow-moving vehicle.",
+        "D": "A vehicle that must travel in a carpool lane."
+      },
+      "correct_answer": "C",
+      "explanation": "This triangle identifies a slow-moving vehicle, such as road maintenance equipment. Expect to close the gap more quickly and adjust your speed.",
+      "source_section": "Section 7",
+      "source_page": 45
+    },
+    {
+      "id": 154,
+      "category": "Bicycles",
+      "question": "A bicyclist is using the center of a lane that is too narrow for a car and bicycle to travel side by side. How should you respond?",
+      "options": {
+        "A": "Honk until the rider moves to the edge of the lane.",
+        "B": "Follow at a safe distance until you can pass with enough clearance.",
+        "C": "Move close behind the bicycle to prompt the rider to pull aside.",
+        "D": "Pass within the same lane if you slow to the rider’s speed."
+      },
+      "correct_answer": "B",
+      "explanation": "Bicyclists may use more of a narrow lane for safety. Wait until you have enough room to pass safely.",
+      "source_section": "Section 7",
+      "source_page": 48
+    },
+    {
+      "id": 155,
+      "category": "Bicycles",
+      "question": "A bicyclist is slightly ahead of you in the bike lane as you approach a right turn. How should you handle the turn?",
+      "options": {
+        "A": "Slow down, let the rider go ahead, then merge behind them if it is safe.",
+        "B": "Accelerate past the rider and turn right across their path.",
+        "C": "Turn from the travel lane alongside the rider.",
+        "D": "Move into the bike lane beside the rider and wait for them to slow."
+      },
+      "correct_answer": "A",
+      "explanation": "Yield to the bicyclist. When safe, move behind them before turning to avoid crossing directly in front of them.",
+      "source_section": "Section 7",
+      "source_page": 48
+    },
+    {
+      "id": 156,
+      "category": "Freeway Driving",
+      "question": "A patrol vehicle ahead is weaving across freeway lanes with emergency lights on during a traffic break. What should you do?",
+      "options": {
+        "A": "Pass in the far-right lane while the patrol vehicle is on the left.",
+        "B": "Follow close enough to prevent other cars from merging ahead.",
+        "C": "Stop immediately in your lane even if the patrol vehicle is still moving.",
+        "D": "Slow gradually, keep a safe gap, and remain behind it."
+      },
+      "correct_answer": "D",
+      "explanation": "A traffic break slows or stops traffic for a hazard. Match the slower speed, use your hazard lights to warn drivers behind you, and stay behind the patrol vehicle.",
+      "source_section": "Section 8",
+      "source_page": 64
+    },
+    {
+      "id": 157,
+      "category": "Occupant Safety",
+      "question": "Where should the lap portion of a seat belt sit?",
+      "options": {
+        "A": "Across your waist with enough slack to lean forward.",
+        "B": "High across your abdomen.",
+        "C": "Snug and low across your hips.",
+        "D": "Loose across your thighs."
+      },
+      "correct_answer": "C",
+      "explanation": "A low, snug lap belt rests on your hips and helps prevent you from sliding under it in a crash.",
+      "source_section": "Section 8",
+      "source_page": 65
+    },
+    {
+      "id": 158,
+      "category": "Occupant Safety",
+      "question": "How should you wear the shoulder portion of a seat belt?",
+      "options": {
+        "A": "Behind your back if the lap belt is snug.",
+        "B": "Under your arm and across your ribs.",
+        "C": "Loose against the outer edge of your shoulder.",
+        "D": "Across your shoulder and chest with little or no slack."
+      },
+      "correct_answer": "D",
+      "explanation": "The shoulder belt should hold your upper body in place. Keep it across your shoulder and chest.",
+      "source_section": "Section 8",
+      "source_page": 65
+    },
+    {
+      "id": 159,
+      "category": "Child Passengers",
+      "question": "How should a one-year-old who weighs 25 pounds and is 30 inches tall ride?",
+      "options": {
+        "A": "In a forward-facing seat if the harness fits snugly.",
+        "B": "In a rear-facing child restraint in the back seat.",
+        "C": "In a rear-facing seat in front of an active passenger airbag.",
+        "D": "In a booster seat with a lap and shoulder belt."
+      },
+      "correct_answer": "B",
+      "explanation": "A child under two who is under both 40 pounds and 40 inches must use a rear-facing restraint. Keep it away from an active front airbag.",
+      "source_section": "Section 8",
+      "source_page": 66
+    },
+    {
+      "id": 160,
+      "category": "Child Passengers",
+      "question": "You are driving a four-year-old who is well under 4 feet 9 inches tall. Your back seat is available. How should the child ride?",
+      "options": {
+        "A": "In either seat with a lap belt if the trip is short.",
+        "B": "Buckled into the back seat with a standard adult belt alone.",
+        "C": "Secured in an appropriate, federally approved child restraint in the back seat.",
+        "D": "In the front seat with the shoulder belt behind their back."
+      },
+      "correct_answer": "C",
+      "explanation": "Use an approved restraint that fits the child and install it properly in the back seat when available.",
+      "source_section": "Section 8",
+      "source_page": 66
+    },
+    {
+      "id": 161,
+      "category": "Occupant Safety",
+      "question": "If you can still control the vehicle, how far should your breastbone be from the center of the steering wheel airbag cover?",
+      "options": {
+        "A": "At least 8 inches.",
+        "B": "At least 6 inches.",
+        "C": "At least 4 inches.",
+        "D": "At least 10 inches."
+      },
+      "correct_answer": "D",
+      "explanation": "The handbook recommends 10 inches or more between your breastbone and the airbag cover as long as you can operate the controls safely.",
+      "source_section": "Section 8",
+      "source_page": 67
+    },
+    {
+      "id": 162,
+      "category": "Child Passengers",
+      "question": "On a hot day, is leaving a car window slightly open enough to make it safe to leave a young child alone inside?",
+      "options": {
+        "A": "No. A parked car can heat up rapidly even with a window cracked.",
+        "B": "Yes, if the car is parked in the shade.",
+        "C": "Yes, if the child is buckled into a car seat.",
+        "D": "Yes, if the window on the sunny side is open."
+      },
+      "correct_answer": "A",
+      "explanation": "Temperatures can rise quickly inside a parked vehicle. A partly open window does little to prevent dangerous heat buildup.",
+      "source_section": "Section 8",
+      "source_page": 67
+    },
+    {
+      "id": 163,
+      "category": "Speed Limits",
+      "question": "The posted limit is 55 mph, but heavy fog makes that speed unsafe. What does California’s Basic Speed Law require?",
+      "options": {
+        "A": "Drive at a speed that is safe for the conditions, below the posted limit if needed.",
+        "B": "Drive within five mph of the posted speed regardless of visibility.",
+        "C": "Continue at 55 mph until the posted limit changes.",
+        "D": "Maintain the posted speed if vehicles behind you are keeping up."
+      },
+      "correct_answer": "A",
+      "explanation": "The posted limit is a maximum in favorable conditions. The Basic Speed Law requires a lower speed when traffic, weather, or the road makes it necessary.",
+      "source_section": "Section 8",
+      "source_page": 67
+    },
+    {
+      "id": 164,
+      "category": "Speed Limits",
+      "question": "What is the usual maximum speed on a two-lane undivided highway unless posted otherwise?",
+      "options": {
+        "A": "55 mph",
+        "B": "45 mph",
+        "C": "60 mph",
+        "D": "65 mph"
+      },
+      "correct_answer": "A",
+      "explanation": "The usual maximum on a two-lane undivided highway is 55 mph. Adjust your speed for conditions and posted restrictions.",
+      "source_section": "Section 8",
+      "source_page": 67
+    },
+    {
+      "id": 165,
+      "category": "Towing",
+      "question": "What is the maximum speed for a vehicle towing a trailer on a California highway, even when passenger cars can go faster?",
+      "options": {
+        "A": "60 mph",
+        "B": "55 mph",
+        "C": "70 mph",
+        "D": "65 mph"
+      },
+      "correct_answer": "B",
+      "explanation": "The maximum is 55 mph when towing a trailer. Follow lower limits and slow further if conditions require it.",
+      "source_section": "Section 8",
+      "source_page": 67
+    },
+    {
+      "id": 166,
+      "category": "Weather",
+      "question": "Strong crosswinds are pushing your vehicle. How should you respond?",
+      "options": {
+        "A": "Speed up to reduce the time each gust pushes your car.",
+        "B": "Drive closer to large trucks so they block the wind.",
+        "C": "Slow down, hold the wheel firmly, and turn off cruise control.",
+        "D": "Maintain speed with cruise control and loosen your grip."
+      },
+      "correct_answer": "C",
+      "explanation": "Slower speed gives you more time to react to gusts. Keep steering and speed under direct control.",
+      "source_section": "Section 8",
+      "source_page": 63
+    },
+    {
+      "id": 167,
+      "category": "Weather",
+      "question": "Water covers the road and you cannot tell how deep it is. What is the safest choice?",
+      "options": {
+        "A": "Enter slowly because still water is safe to cross.",
+        "B": "Turn around when safe and find another route.",
+        "C": "Follow the vehicle ahead closely to stay in its path.",
+        "D": "Drive through quickly before the water rises farther."
+      },
+      "correct_answer": "B",
+      "explanation": "Floodwater can hide debris, a deep drop, or a washed-out road. Water of unknown depth is best avoided.",
+      "source_section": "Section 8",
+      "source_page": 63
+    },
+    {
+      "id": 168,
+      "category": "Vehicle Emergencies",
+      "question": "A tire blows out at highway speed. What should you do first?",
+      "options": {
+        "A": "Take your foot off the accelerator abruptly and steer sharply.",
+        "B": "Hold the wheel firmly with both hands and stabilize the vehicle.",
+        "C": "Press the brake pedal hard to stop the vehicle quickly.",
+        "D": "Turn immediately toward the shoulder before your speed drops."
+      },
+      "correct_answer": "B",
+      "explanation": "Keep control of the steering, ease off the accelerator gradually, and pull off safely after the vehicle stabilizes.",
+      "source_section": "Section 8",
+      "source_page": 68
+    },
+    {
+      "id": 169,
+      "category": "Vehicle Emergencies",
+      "question": "Your right wheels drift off the pavement onto the shoulder. What should you do?",
+      "options": {
+        "A": "Yank the steering wheel left as soon as you feel the wheels leave the pavement.",
+        "B": "Accelerate to climb back onto the pavement right away.",
+        "C": "Brake hard and turn sharply back into your lane at the same time.",
+        "D": "Grip the wheel, ease off the accelerator, and return to the pavement carefully after slowing and checking traffic."
+      },
+      "correct_answer": "D",
+      "explanation": "Slow down while keeping the vehicle steady. Check behind you and steer back gently to avoid swerving into another lane.",
+      "source_section": "Section 8",
+      "source_page": 68
+    },
+    {
+      "id": 170,
+      "category": "Railroad Crossings",
+      "question": "Your vehicle stalls on railroad tracks as a train approaches. Which way should you run after getting out immediately?",
+      "options": {
+        "A": "Along the tracks toward the closest crossing gate.",
+        "B": "Diagonally away from the tracks toward the direction the train is going.",
+        "C": "Diagonally away from the tracks toward the direction the train is coming from.",
+        "D": "Along the tracks in the same direction the train is moving."
+      },
+      "correct_answer": "C",
+      "explanation": "Get away from the tracks and angle toward the approaching train’s direction to avoid debris carried forward in a crash. Call 911 once clear.",
+      "source_section": "Section 8",
+      "source_page": 70
+    },
+    {
+      "id": 171,
+      "category": "Railroad Crossings",
+      "question": "Your vehicle stalls on railroad tracks. No train is visible and the warning lights are off. What should you do?",
+      "options": {
+        "A": "Wait for the warning lights to turn on before leaving the vehicle.",
+        "B": "Stay inside and keep trying to restart while someone watches for a train.",
+        "C": "Get out, call the railroad emergency number posted at the crossing with the crossing ID, then call 911.",
+        "D": "Call a tow company first and stay in the car until it arrives."
+      },
+      "correct_answer": "C",
+      "explanation": "Clear the tracks immediately. The posted emergency number and crossing ID help the railroad locate the crossing quickly.",
+      "source_section": "Section 8",
+      "source_page": 70
+    },
+    {
+      "id": 172,
+      "category": "Distracted Driving",
+      "question": "An adult driver needs to use one touch to activate a navigation app while driving. How must the phone be set up?",
+      "options": {
+        "A": "Mounted where it does not block the driver’s view.",
+        "B": "Resting loose on the passenger seat.",
+        "C": "Held at the top of the steering wheel.",
+        "D": "Held below the window so it is out of sight."
+      },
+      "correct_answer": "A",
+      "explanation": "An adult may use a single tap or swipe on a properly mounted phone. The mount must leave the driver’s view clear.",
+      "source_section": "Section 8",
+      "source_page": 71
+    },
+    {
+      "id": 173,
+      "category": "Distracted Driving",
+      "question": "When may a driver under 18 use a cell phone while driving?",
+      "options": {
+        "A": "To take a call through a hands-free headset.",
+        "B": "To call for emergency assistance.",
+        "C": "To answer a call from a parent or guardian.",
+        "D": "To send a short text using voice controls."
+      },
+      "correct_answer": "B",
+      "explanation": "Minors cannot make ordinary calls or send messages while driving, even hands-free. A call for emergency assistance is an exception.",
+      "source_section": "Section 8",
+      "source_page": 71
+    },
+    {
+      "id": 174,
+      "category": "Driver Fitness",
+      "question": "How does fatigue affect your ability to drive safely?",
+      "options": {
+        "A": "It improves attention to details by reducing distractions.",
+        "B": "It can make hazards harder to see and slow your reactions.",
+        "C": "It affects comfort while leaving reaction time unchanged.",
+        "D": "It matters only at highway speeds."
+      },
+      "correct_answer": "B",
+      "explanation": "Fatigue can impair vision and increase reaction time. Plan to stop and rest if you are too tired to drive safely.",
+      "source_section": "Section 5",
+      "source_page": 9
+    },
+    {
+      "id": 175,
+      "category": "Alcohol and Drugs",
+      "question": "A driver takes a prescribed medicine that impairs their ability to drive. Can they be charged with DUI?",
+      "options": {
+        "A": "Only if the driver also drank alcohol.",
+        "B": "Only if the medication was prescribed to someone else.",
+        "C": "Yes. DUI laws apply to impairing prescription drugs too.",
+        "D": "Only if the driver is under 21."
+      },
+      "correct_answer": "C",
+      "explanation": "DUI laws apply to drugs that impair driving, including prescribed and over-the-counter medicine as well as illegal drugs.",
+      "source_section": "Section 9",
+      "source_page": 72
+    },
+    {
+      "id": 176,
+      "category": "Alcohol and Drugs",
+      "question": "Where may an adult carry an open bottle of alcohol in a passenger car with a separate trunk?",
+      "options": {
+        "A": "In the closed glove compartment.",
+        "B": "In the trunk.",
+        "C": "Under the passenger seat.",
+        "D": "In a bag at a passenger’s feet."
+      },
+      "correct_answer": "B",
+      "explanation": "Keep an open container out of the passenger area. A separate trunk is an appropriate place to carry it.",
+      "source_section": "Section 9",
+      "source_page": 72
+    },
+    {
+      "id": 177,
+      "category": "Alcohol and Drugs",
+      "question": "What BAC threshold applies to a driver on DUI probation, regardless of age?",
+      "options": {
+        "A": "0.08%",
+        "B": "0.04%",
+        "C": "0.05%",
+        "D": "0.01%"
+      },
+      "correct_answer": "D",
+      "explanation": "The 0.01% BAC threshold applies during DUI probation, including to drivers who are 21 or older.",
+      "source_section": "Section 9",
+      "source_page": 73
+    },
+    {
+      "id": 178,
+      "category": "Alcohol and Drugs",
+      "question": "What BAC threshold applies when driving a passenger for hire?",
+      "options": {
+        "A": "0.04%",
+        "B": "0.08%",
+        "C": "0.05%",
+        "D": "0.01%"
+      },
+      "correct_answer": "A",
+      "explanation": "The 0.04% limit applies while transporting a passenger for hire. Impairment can also make driving illegal below that level.",
+      "source_section": "Section 9",
+      "source_page": 73
+    },
+    {
+      "id": 179,
+      "category": "Alcohol and Drugs",
+      "question": "After a lawful DUI arrest, what can happen if you refuse a legally required chemical test?",
+      "options": {
+        "A": "DMV can suspend or revoke your driving privilege.",
+        "B": "The refusal affects only your vehicle registration.",
+        "C": "Your driving privilege remains valid until you request a hearing.",
+        "D": "DMV can take action only if a later test shows you were over the limit."
+      },
+      "correct_answer": "A",
+      "explanation": "California’s implied consent rules require applicable chemical testing after a lawful DUI arrest. Refusal can bring a license suspension or revocation.",
+      "source_section": "Section 9",
+      "source_page": 74
+    },
+    {
+      "id": 180,
+      "category": "Alcohol and Drugs",
+      "question": "How long does a DUI conviction stay on your California driving record?",
+      "options": {
+        "A": "Seven years",
+        "B": "Ten years",
+        "C": "Five years",
+        "D": "Three years"
+      },
+      "correct_answer": "B",
+      "explanation": "A DUI conviction stays on your driving record for ten years. A later DUI within that period can bring additional penalties.",
+      "source_section": "Section 9",
+      "source_page": 74
+    },
+    {
+      "id": 181,
+      "category": "Insurance",
+      "question": "What are the standard minimum auto liability limits per collision for injury or death to one person, injury or death to multiple people, and property damage?",
+      "options": {
+        "A": "$25,000 / $50,000 / $10,000",
+        "B": "$30,000 / $60,000 / $15,000",
+        "C": "$15,000 / $30,000 / $5,000",
+        "D": "$50,000 / $100,000 / $25,000"
+      },
+      "correct_answer": "B",
+      "explanation": "The standard minimums are $30,000 for injury or death to one person, $60,000 for injury or death to more than one person, and $15,000 for property damage.",
+      "source_section": "Section 10",
+      "source_page": 76
+    },
+    {
+      "id": 182,
+      "category": "Collisions",
+      "question": "You have stopped after a collision and see that someone is injured. What should you do right away?",
+      "options": {
+        "A": "Wait until all drivers have exchanged information.",
+        "B": "File a report with DMV before calling anyone.",
+        "C": "Call your insurance company first.",
+        "D": "Call 911."
+      },
+      "correct_answer": "D",
+      "explanation": "Call 911 right away so emergency responders can help the injured person.",
+      "source_section": "Section 10",
+      "source_page": 77
+    },
+    {
+      "id": 183,
+      "category": "Collisions",
+      "question": "After a minor collision, nobody is hurt and both vehicles can still be driven. What should you do if you are blocking traffic?",
+      "options": {
+        "A": "Wait in the travel lane until enough vehicles pass to make room.",
+        "B": "Drive away once you have photographed the other vehicle’s license plate.",
+        "C": "Move the vehicles out of traffic when safe, then exchange information.",
+        "D": "Leave both vehicles where they stopped until an insurance adjuster arrives."
+      },
+      "correct_answer": "C",
+      "explanation": "If no one is hurt, move drivable vehicles out of traffic when safe. Then follow reporting requirements and exchange license, registration, address, and insurance information.",
+      "source_section": "Section 10",
+      "source_page": 77
+    },
+    {
+      "id": 184,
+      "category": "Collisions",
+      "question": "You damage an unattended parked car and cannot find the owner. What must you do?",
+      "options": {
+        "A": "Report only to your insurer because no one was in the parked car.",
+        "B": "Wait for the other owner to file a report before identifying yourself.",
+        "C": "Leave a securely attached note with your contact information and report the collision to law enforcement.",
+        "D": "Leave a note with just your license plate number and take no other action."
+      },
+      "correct_answer": "C",
+      "explanation": "Try to find the owner first. If you cannot, securely leave your name, phone number, and address, and notify law enforcement.",
+      "source_section": "Section 10",
+      "source_page": 77
+    },
+    {
+      "id": 185,
+      "category": "Collisions",
+      "question": "If a collision injures or kills someone, how soon must a report be made to law enforcement?",
+      "options": {
+        "A": "Within 10 days.",
+        "B": "Within 48 hours.",
+        "C": "Within 5 days.",
+        "D": "Within 24 hours."
+      },
+      "correct_answer": "D",
+      "explanation": "Report an injury or fatal collision to law enforcement within 24 hours. The separate DMV reporting deadline is 10 days.",
+      "source_section": "Section 10",
+      "source_page": 77
+    },
+    {
+      "id": 186,
+      "category": "Collisions",
+      "question": "You were involved in a collision with a minor injury. How long do you have to report it to DMV on form SR 1?",
+      "options": {
+        "A": "24 hours",
+        "B": "10 days",
+        "C": "30 days",
+        "D": "5 days"
+      },
+      "correct_answer": "B",
+      "explanation": "File an SR 1 with DMV within 10 days for any injury, including a minor one, even if you were not at fault.",
+      "source_section": "Section 10",
+      "source_page": 78
+    },
+    {
+      "id": 187,
+      "category": "Collisions",
+      "question": "Nobody was hurt in a collision. Above what amount of property damage is an SR 1 report required?",
+      "options": {
+        "A": "$2,000",
+        "B": "$500",
+        "C": "$1,000",
+        "D": "$5,000"
+      },
+      "correct_answer": "C",
+      "explanation": "File an SR 1 within 10 days when property damage exceeds $1,000, even if the collision happened on private property.",
+      "source_section": "Section 10",
+      "source_page": 78
+    },
+    {
+      "id": 188,
+      "category": "Collisions",
+      "question": "A police officer writes a report for a collision that meets DMV reporting requirements. What is your SR 1 responsibility?",
+      "options": {
+        "A": "File only if the other driver does not submit their SR 1.",
+        "B": "Make sure you or your representative still files the SR 1 with DMV.",
+        "C": "Wait for law enforcement to send the SR 1 on your behalf.",
+        "D": "File only if the officer decides you caused the collision."
+      },
+      "correct_answer": "B",
+      "explanation": "A police report and an SR 1 are separate. Each driver is responsible for filing with DMV or having their representative do so.",
+      "source_section": "Section 10",
+      "source_page": 78
+    },
+    {
+      "id": 189,
+      "category": "Vehicle Registration",
+      "question": "After buying a vehicle from a private seller, how long do you have to transfer ownership into your name?",
+      "options": {
+        "A": "10 days",
+        "B": "30 days",
+        "C": "20 days",
+        "D": "5 days"
+      },
+      "correct_answer": "A",
+      "explanation": "A buyer must transfer ownership to their name within 10 days of the purchase.",
+      "source_section": "Section 11",
+      "source_page": 79
+    },
+    {
+      "id": 190,
+      "category": "Vehicle Registration",
+      "question": "After selling your vehicle, how soon must you notify DMV using the Notice of Transfer and Release of Liability?",
+      "options": {
+        "A": "Within 30 days.",
+        "B": "Within 10 days.",
+        "C": "Within 20 days.",
+        "D": "Within 5 days."
+      },
+      "correct_answer": "D",
+      "explanation": "The seller has five days to notify DMV. The buyer is responsible for transferring ownership.",
+      "source_section": "Section 11",
+      "source_page": 79
+    },
+    {
+      "id": 191,
+      "category": "Vehicle Registration",
+      "question": "After becoming a California resident, how long do you generally have to register a vehicle brought from another state?",
+      "options": {
+        "A": "10 days",
+        "B": "20 days",
+        "C": "60 days",
+        "D": "30 days"
+      },
+      "correct_answer": "B",
+      "explanation": "California generally requires registration within 20 days after you become a resident or get a job in the state.",
+      "source_section": "Section 11",
+      "source_page": 79
+    },
+    {
+      "id": 192,
+      "category": "Licensing",
+      "question": "How soon must you notify DMV of your new address after you move?",
+      "options": {
+        "A": "Within 10 days.",
+        "B": "When your license next expires.",
+        "C": "Within 20 days.",
+        "D": "Within 5 days."
+      },
+      "correct_answer": "A",
+      "explanation": "Update your address with DMV within 10 days so it has the correct address on file.",
+      "source_section": "Section 4",
+      "source_page": 8
+    },
+    {
+      "id": 193,
+      "category": "Teen Drivers",
+      "question": "What is the minimum age to apply for a California instruction permit as a minor?",
+      "options": {
+        "A": "16 years old",
+        "B": "15 years old",
+        "C": "16½ years old",
+        "D": "15½ years old"
+      },
+      "correct_answer": "D",
+      "explanation": "A minor can apply for an instruction permit at 15½ after meeting the applicable driver-education and application requirements.",
+      "source_section": "Section 2",
+      "source_page": 3
+    },
+    {
+      "id": 194,
+      "category": "Teen Drivers",
+      "question": "A 17-year-old has had a provisional license for four months and wants to drive a 19-year-old friend during the day. No exception applies. Who may accompany them to satisfy the passenger restriction?",
+      "options": {
+        "A": "A California-licensed adult who is at least 25.",
+        "B": "Any passenger who has turned 20.",
+        "C": "Any adult permit holder who is at least 25.",
+        "D": "Another provisional driver who passed the drive test first."
+      },
+      "correct_answer": "A",
+      "explanation": "During the first year, a provisional driver generally needs a licensed parent or guardian or a California-licensed driver age 25 or older to carry passengers under 20.",
+      "source_section": "Section 2",
+      "source_page": 4
+    },
+    {
+      "id": 195,
+      "category": "Teen Drivers",
+      "question": "A 16-year-old just received an instruction permit. When may they first use it to drive?",
+      "options": {
+        "A": "Immediately after leaving DMV with any licensed adult.",
+        "B": "Only after completing all 50 practice hours.",
+        "C": "After holding the permit for one week.",
+        "D": "When they begin behind-the-wheel training and the instructor validates the permit."
+      },
+      "correct_answer": "D",
+      "explanation": "A minor’s instruction permit must be validated by their driving instructor at the start of behind-the-wheel training before it can be used for practice.",
+      "source_section": "Section 2",
+      "source_page": 3
+    },
+    {
+      "id": 196,
+      "category": "Night Driving",
+      "question": "How should you choose your speed on an unlit road at night?",
+      "options": {
+        "A": "Drive slowly enough to stop within the distance your headlights illuminate.",
+        "B": "Match the vehicle ahead, even if it is beyond your headlights.",
+        "C": "Maintain the posted limit whenever there is no oncoming traffic.",
+        "D": "Choose a speed based only on the condition of the pavement."
+      },
+      "correct_answer": "A",
+      "explanation": "You need time to react to hazards once they enter your headlight range. Keep your stopping distance within the part of the road you can see.",
+      "source_section": "Section 8",
+      "source_page": 59
+    },
+    {
+      "id": 197,
+      "category": "Bicycles",
+      "question": "You approach a bicyclist on a two-lane road as a car comes toward you. There is too little space to pass safely. What should you do?",
+      "options": {
+        "A": "Sound your horn and pass as the oncoming car draws near.",
+        "B": "Pass between the bicyclist and the car while both are in view.",
+        "C": "Slow down and wait behind the bicyclist until the oncoming car passes.",
+        "D": "Cross the center line before the oncoming car enters the narrow section."
+      },
+      "correct_answer": "C",
+      "explanation": "Take one hazard at a time. Wait for oncoming traffic to clear, then pass when you can give the rider enough space.",
+      "source_section": "Section 8",
+      "source_page": 68
+    },
+    {
+      "id": 198,
+      "category": "Weather",
+      "question": "Fog becomes so thick that you can no longer continue safely. You can see a safe place fully off the roadway. What should you do?",
+      "options": {
+        "A": "Stop in your travel lane and leave your headlights on.",
+        "B": "Pull fully off the road, turn on your hazard lights, and wait for visibility to improve.",
+        "C": "Switch to high beams and continue at the same speed.",
+        "D": "Follow the nearest taillights at a shorter distance."
+      },
+      "correct_answer": "B",
+      "explanation": "Get clear of moving traffic before stopping. Hazard lights help other drivers see you while you wait for conditions to improve.",
+      "source_section": "Section 8",
+      "source_page": 64
+    },
+    {
+      "id": 199,
+      "category": "Vehicle Emergencies",
+      "question": "In an emergency stop with four-wheel antilock brakes (ABS), how should you apply the brake pedal?",
+      "options": {
+        "A": "Use the parking brake before pressing it.",
+        "B": "Press it firmly and keep pressure on it.",
+        "C": "Pump it repeatedly as fast as you can.",
+        "D": "Release it as soon as you feel it pulse."
+      },
+      "correct_answer": "B",
+      "explanation": "With four-wheel ABS, maintain firm pedal pressure so the system can manage braking at each wheel.",
+      "source_section": "Section 8",
+      "source_page": 60
+    },
+    {
+      "id": 200,
+      "category": "Vehicle Safety",
+      "question": "Why should you avoid running a gasoline engine in a garage with the door closed?",
+      "options": {
+        "A": "The engine will stop as soon as the exhaust becomes visible.",
+        "B": "The exhaust gas is only hazardous if you can see smoke.",
+        "C": "Deadly carbon monoxide can build up without a warning odor.",
+        "D": "The battery will lose its charge before the engine warms up."
+      },
+      "correct_answer": "C",
+      "explanation": "Carbon monoxide from vehicle exhaust is odorless and can reach dangerous levels in an enclosed garage.",
+      "source_section": "Section 8",
+      "source_page": 71
+    }
+  ]
+}
