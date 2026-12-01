@@ -176,4 +176,26 @@ describe('California DMV practice', () => {
     await wrapper.get('.dmv-missed-toggle').trigger('click')
     expect(wrapper.get('.dmv-missed-list li').text()).toContain('Missed 1 time')
   })
+
+  it('clears all missed counts from the missed-questions view', async () => {
+    const wrapper = mount(DmvCaliforniaView)
+
+    await wrapper.get('input[value="A"]').setValue(true)
+    await wrapper.get('form').trigger('submit')
+    await wrapper.get('.button--dmv-next').trigger('click')
+
+    await wrapper.get('.dmv-missed-toggle').trigger('click')
+    expect(wrapper.findAll('.dmv-missed-list li')).toHaveLength(1)
+
+    await wrapper.get('.dmv-missed-clear').trigger('click')
+    expect(wrapper.find('.dmv-missed-list').exists()).toBe(false)
+    expect(wrapper.get('.dmv-missed').text()).toContain('Questions you answer incorrectly')
+    expect(JSON.parse(localStorage.getItem(DMV_MISSES_STORAGE_KEY) ?? '{}')).toEqual({})
+
+    await wrapper.get('.dmv-missed-toggle').trigger('click')
+    expect(wrapper.get('.dmv-missed-toggle').text()).toBe('Missed questions (0)')
+    await wrapper.get('input[value="A"]').setValue(true)
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.get('.answer-result').text()).toContain('Missed 1 time')
+  })
 })

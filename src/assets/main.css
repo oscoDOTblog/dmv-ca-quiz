@@ -76,7 +76,8 @@
   gap: clamp(1rem, 3vw, 2rem);
 }
 .dmv-missed-toggle,
-.dmv-theme-toggle {
+.dmv-theme-toggle,
+.dmv-missed-clear {
   min-height: 2.75rem;
   border: 0;
   padding: 0;
@@ -87,7 +88,8 @@
   font-weight: 650;
 }
 .dmv-missed-toggle:hover,
-.dmv-theme-toggle:hover {
+.dmv-theme-toggle:hover,
+.dmv-missed-clear:hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
@@ -105,6 +107,12 @@
 }
 .dmv-missed > p {
   color: #607084;
+}
+.dmv-missed-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
 }
 .dmv-missed-list {
   margin: 2rem 0 0;
@@ -352,6 +360,74 @@
   align-items: center;
   gap: 0.75rem 1.5rem;
   margin-top: 1rem;
+}
+:root[data-theme='dark'] .dmv-page {
+  color: #e9eef5;
+  background: #111a26;
+}
+:root[data-theme='dark'] .dmv-topbar {
+  border-bottom-color: #344357;
+  background: #1b2838;
+}
+:root[data-theme='dark'] .dmv-bank-count,
+:root[data-theme='dark'] .dmv-missed > p,
+:root[data-theme='dark'] .dmv-missed-list span,
+:root[data-theme='dark'] .dmv-question-meta,
+:root[data-theme='dark'] .dmv-results > p:not(.context-line),
+:root[data-theme='dark'] .answer-result > span {
+  color: #a8b7c9;
+}
+:root[data-theme='dark'] .dmv-missed-toggle,
+:root[data-theme='dark'] .dmv-theme-toggle,
+:root[data-theme='dark'] .dmv-missed-clear {
+  color: #9cc7ff;
+}
+:root[data-theme='dark'] .dmv-missed-list {
+  border-bottom-color: #344357;
+  background: #1b2838;
+}
+:root[data-theme='dark'] .dmv-missed-list li {
+  border-top-color: #344357;
+}
+:root[data-theme='dark'] .dmv-options label {
+  border-color: #344357;
+  background: #1b2838;
+}
+:root[data-theme='dark'] .dmv-options label:hover,
+:root[data-theme='dark'] .dmv-options label.selected {
+  border-color: #86b3ff;
+}
+:root[data-theme='dark'] .dmv-options label.selected {
+  box-shadow: inset 4px 0 #86b3ff;
+}
+:root[data-theme='dark'] .dmv-options label.correct {
+  border-color: #75d8bd;
+  background: #183c39;
+  box-shadow: inset 4px 0 #75d8bd;
+}
+:root[data-theme='dark'] .dmv-options label.incorrect {
+  border-color: #ff8da4;
+  background: #3a2530;
+  box-shadow: inset 4px 0 #ff8da4;
+}
+:root[data-theme='dark'] .option-key {
+  border-color: #52657a;
+}
+:root[data-theme='dark'] .answer-result {
+  border-left-color: #ff8da4;
+  background: #1b2838;
+}
+:root[data-theme='dark'] .answer-result--correct {
+  border-left-color: #75d8bd;
+}
+:root[data-theme='dark'] .answer-verdict {
+  color: #ff8da4;
+}
+:root[data-theme='dark'] .answer-result--correct .answer-verdict {
+  color: #75d8bd;
+}
+:root[data-theme='dark'] .button--dmv-next {
+  background: #263d59;
 }
 @media (max-width: 820px) {
   .dmv-layout {

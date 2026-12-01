@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue'
 import questionBank from '@/data/californiaDmvQuestions.json'
-import { loadDmvMissCounts, recordDmvMiss } from '@/services/dmvPractice'
+import { clearDmvMissCounts, loadDmvMissCounts, recordDmvMiss } from '@/services/dmvPractice'
 import { applyTheme, loadTheme, saveTheme, type Theme } from '@/services/theme'
 
 type AnswerKey = 'A' | 'B' | 'C' | 'D'
@@ -72,6 +72,10 @@ function toggleTheme() {
   theme.value = theme.value === 'dark' ? 'light' : 'dark'
   applyTheme(theme.value)
   saveTheme(theme.value)
+}
+
+function clearMissedQuestions() {
+  missCounts.value = clearDmvMissCounts()
 }
 
 function startReview() {
@@ -175,9 +179,14 @@ function optionClass(key: string) {
     <main v-if="showMissed" class="dmv-missed">
       <h1 ref="missedHeading" tabindex="-1">Missed questions</h1>
       <template v-if="missedQuestions.length">
-        <button class="button button--dmv-submit" type="button" @click="startReview">
-          Practice missed questions
-        </button>
+        <div class="dmv-missed-actions">
+          <button class="button button--dmv-submit" type="button" @click="startReview">
+            Practice missed questions
+          </button>
+          <button class="dmv-missed-clear" type="button" @click="clearMissedQuestions">
+            Clear missed list
+          </button>
+        </div>
         <ol class="dmv-missed-list" role="list">
           <li v-for="question in missedQuestions" :key="question.id">
             <p>{{ question.question }}</p>

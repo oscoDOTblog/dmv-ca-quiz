@@ -21,6 +21,15 @@ export function loadDmvMissCounts(): MissCounts {
   }
 }
 
+export function clearDmvMissCounts(): MissCounts {
+  try {
+    window.localStorage.removeItem(DMV_MISSES_STORAGE_KEY)
+  } catch {
+    // Keep the counts available for this visit when browser storage is unavailable.
+  }
+  return {}
+}
+
 export function recordDmvMiss(questionId: number, currentCounts: MissCounts): MissCounts {
   const counts = loadDmvMissCounts()
   for (const [id, count] of Object.entries(currentCounts)) {
