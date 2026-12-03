@@ -278,6 +278,12 @@ function optionClass(key: string) {
                 <span v-else-if="option.key === session.submittedAnswer" class="option-mark"
                   >×</span
                 >
+                <span
+                  v-else-if="!session.submittedAnswer && option.key === session.selectedAnswer"
+                  class="option-selection"
+                  aria-hidden="true"
+                  >Selected</span
+                >
               </label>
             </fieldset>
             <button

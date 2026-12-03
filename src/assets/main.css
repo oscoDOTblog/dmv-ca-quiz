@@ -271,12 +271,23 @@
   background: #fff;
   line-height: 1.4;
 }
-.dmv-options label:hover,
-.dmv-options label.selected {
+.dmv-options fieldset:not(:disabled) label:hover {
   border-color: #0b56a1;
 }
 .dmv-options label.selected {
-  box-shadow: inset 4px 0 #0b56a1;
+  border-color: #0b56a1;
+  color: #fff;
+  background: #0b56a1;
+  box-shadow: inset 4px 0 #073b70;
+}
+.dmv-options label.selected .option-key {
+  border-color: #fff;
+  color: #0b56a1;
+  background: #fff;
+}
+.dmv-options label:has(input:focus-visible) {
+  outline: 3px solid #0b56a1;
+  outline-offset: 3px;
 }
 .dmv-options label.correct {
   border-color: #16734b;
@@ -299,6 +310,10 @@
   place-items: center;
   border: 1px solid #aebbc8;
   border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.option-selection {
   font-size: 0.75rem;
   font-weight: 700;
 }
@@ -421,12 +436,22 @@
   border-color: #344357;
   background: #1b2838;
 }
-:root[data-theme='dark'] .dmv-options label:hover,
-:root[data-theme='dark'] .dmv-options label.selected {
+:root[data-theme='dark'] .dmv-options fieldset:not(:disabled) label:hover {
   border-color: #86b3ff;
 }
 :root[data-theme='dark'] .dmv-options label.selected {
-  box-shadow: inset 4px 0 #86b3ff;
+  border-color: #9cc7ff;
+  color: #142338;
+  background: #9cc7ff;
+  box-shadow: inset 4px 0 #527fb9;
+}
+:root[data-theme='dark'] .dmv-options label.selected .option-key {
+  border-color: #142338;
+  color: #fff;
+  background: #142338;
+}
+:root[data-theme='dark'] .dmv-options label:has(input:focus-visible) {
+  outline-color: #9cc7ff;
 }
 :root[data-theme='dark'] .dmv-options label.correct {
   border-color: #75d8bd;
