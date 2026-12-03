@@ -189,8 +189,21 @@ function optionClass(key: string) {
         </div>
         <ol class="dmv-missed-list" role="list">
           <li v-for="question in missedQuestions" :key="question.id">
-            <p>{{ question.question }}</p>
+            <p class="dmv-missed-question">{{ question.question }}</p>
             <span>{{ missLabel(question) }}</span>
+            <div class="dmv-missed-details">
+              <p class="dmv-missed-answer">
+                <strong>Correct answer:</strong>
+                {{ question.correct_answer }}. {{ question.options[question.correct_answer as AnswerKey] }}
+              </p>
+              <p class="dmv-missed-explanation">
+                <strong>Explanation:</strong> {{ question.explanation }}
+              </p>
+              <p class="dmv-missed-source">
+                {{ question.source_section }} · p. {{ question.source_page }} ·
+                California Driver’s Handbook
+              </p>
+            </div>
           </li>
         </ol>
       </template>
