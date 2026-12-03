@@ -35,6 +35,26 @@ describe('California DMV practice', () => {
     }
   })
 
+  it('marks only the selected choice before submission and replaces it with answer feedback', async () => {
+    const wrapper = mount(DmvCaliforniaView)
+
+    expect(wrapper.find('.option-selection').exists()).toBe(false)
+    await wrapper.get('input[value="B"]').setValue(true)
+    expect(wrapper.findAll('label.selected')).toHaveLength(1)
+    expect(wrapper.get('label.selected .option-selection').text()).toBe('Selected')
+    await wrapper.get('input[value="A"]').setValue(true)
+    expect(wrapper.findAll('label.selected')).toHaveLength(1)
+    expect(wrapper.get('label.selected input').attributes('value')).toBe('A')
+    expect(wrapper.find('label.correct').exists()).toBe(false)
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.find('label.selected').exists()).toBe(false)
+    expect(wrapper.find('.option-selection').exists()).toBe(false)
+    expect(wrapper.findAll('label.incorrect')).toHaveLength(1)
+    expect(wrapper.findAll('label.correct')).toHaveLength(1)
+    await wrapper.get('.button--dmv-next').trigger('click')
+    expect(wrapper.find('.option-selection').exists()).toBe(false)
+  })
+
   it('reveals whether a submitted answer is correct before advancing', async () => {
     const wrapper = mount(DmvCaliforniaView)
 
