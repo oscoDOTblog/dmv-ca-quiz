@@ -138,6 +138,25 @@
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
 }
+.dmv-missed-question {
+  font-weight: 650;
+}
+.dmv-missed-details {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+  border-left: 3px solid #16734b;
+  padding-left: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.dmv-missed-answer {
+  color: #16734b;
+}
+.dmv-missed-list .dmv-missed-source {
+  color: #607084;
+  font-size: 0.78rem;
+}
 .dmv-layout {
   min-height: calc(100vh - 4.5rem);
   display: grid;
@@ -388,6 +407,15 @@
 }
 :root[data-theme='dark'] .dmv-missed-list li {
   border-top-color: #344357;
+}
+:root[data-theme='dark'] .dmv-missed-details {
+  border-left-color: #75d8bd;
+}
+:root[data-theme='dark'] .dmv-missed-answer {
+  color: #75d8bd;
+}
+:root[data-theme='dark'] .dmv-missed-list .dmv-missed-source {
+  color: #a8b7c9;
 }
 :root[data-theme='dark'] .dmv-options label {
   border-color: #344357;

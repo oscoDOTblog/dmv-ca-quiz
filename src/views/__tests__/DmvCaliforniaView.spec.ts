@@ -160,8 +160,21 @@ describe('California DMV practice', () => {
       'Missed 2 times',
       'Missed 1 time',
     ])
+    for (const [index, question] of [second, first].entries()) {
+      const item = missed[index]!
+      const correctText = question.options[question.correct_answer as keyof typeof question.options]
+      expect(item.get('.dmv-missed-answer').text()).toContain(
+        `${question.correct_answer}. ${correctText}`,
+      )
+      expect(item.get('.dmv-missed-explanation').text()).toContain(question.explanation)
+      expect(item.get('.dmv-missed-source').text()).toContain(
+        `${question.source_section} · p. ${question.source_page}`,
+      )
+    }
     await reopened.get('.dmv-missed .button').trigger('click')
     expect(reopened.get('h1').text()).toBe(second.question)
+    expect(reopened.find('.dmv-missed-details').exists()).toBe(false)
+    expect(reopened.find('.answer-result').exists()).toBe(false)
   })
 
   it('keeps tracking for the current visit if saving to browser storage fails', async () => {
